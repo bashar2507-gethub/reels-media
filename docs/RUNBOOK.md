@@ -268,6 +268,11 @@ or `images/refs/female_front_dark_headroom.png` for a scene with an overlay, and
    with a simple standing pose.
 4. In the script, give each scene `"image_file": "images/<id>-char/s<n>.jpg"` (no `image_prompt`) and every overlay
    `"y": 330` so figures sit above his head.
+5. Exercise images (owner, 2026-11-29): only correct form, because a wrong movement on screen teaches the viewer
+   the wrong thing. For back exercises the character is drawn from behind (rear three-quarter view), her or his
+   back to the viewer and the face not shown, so the working muscles are what you see (reference: the owner's
+   photo IMG_3480, Magnific `huzSlpVvqL`). Start and end frames of one exercise share the machine, camera and
+   scene, so a video model can move between them.
 
 ## 6. Render (GitHub Actions)
 
