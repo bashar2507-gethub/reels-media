@@ -1,0 +1,9 @@
+{
+  "purpose": "r032: end frames edited from the start frames (same machine, camera and scene) for Kling start/end-frame video (owner 2026-11-29)",
+  "files": {
+    "images/magnific/marah_pulldown_end_1.jpg": "https://pikaso.cdnpk.net/private/production/6197266005/render.jpg?token=exp=1796256000~hmac=efef05b67cd87f88cca35494b7904b72a6f1f0e7492cda37016560b5032cc919",
+    "images/magnific/marah_pulldown_end_2.jpg": "https://pikaso.cdnpk.net/private/production/6197266148/render.jpg?token=exp=1796256000~hmac=1ad564284756581651dfdd419c7d19ed4c8335ec172b0cfd552b87daac77e62a",
+    "images/magnific/marah_row_end_1.jpg": "https://pikaso.cdnpk.net/private/production/6197263271/render.jpg?token=exp=1796256000~hmac=89f59ced51f36cc4e1076664818f72b446b52f808631e5b6e4947771e0a61ee7",
+    "images/magnific/marah_row_end_2.jpg": "https://pikaso.cdnpk.net/private/production/6197263319/render.jpg?token=exp=1796256000~hmac=c460b4e8b7e144e3dd371176bdbebebf069d3eaa33d7b4eacd2112864fe1057a"
+  }
+}
