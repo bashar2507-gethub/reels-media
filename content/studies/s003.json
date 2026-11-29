@@ -1,0 +1,81 @@
+{
+ "id": "s003",
+ "purpose": "Story for the «دراسات» highlight (owner, 2026-11-29, idea 1 of the weekly trends 2026-11-29): partial range of motion at long muscle lengths, Marah's voice (Nora S, eleven_v4, one take, 410 credits, [quickly] per paragraph).",
+ "out_dir": "reels/studies/s003",
+ "audio": "content/audio/studies/s003_marah.mp3",
+ "label": "دراسات  ·  03",
+ "title": "نصّ العدّة تكفي؟",
+ "subtitle": "دراسة صغيرة على جهاز الرجل… مو قاعدة",
+ "source": [
+  "McMahon G. et al., J Strength Cond Res, 2026",
+  "doi: 10.1519/JSC.0000000000005561"
+ ],
+ "institution": "تجربة عشوائية · 45 مشارك · 8 أسابيع",
+ "character": {
+  "src": "images/r030-solo/m_poke1.jpg",
+  "match_skin": true,
+  "x": 0.5,
+  "scale": 0.8,
+  "floor": 1.22
+ },
+ "evidence": {
+  "doi": "10.1519/JSC.0000000000005561",
+  "record": "https://pure.ulster.ac.uk/en/publications/moderate-intensity-resistance-training-with-partial-range-of-moti/",
+  "design": "randomized, 45 participants, 4 groups, 8 weeks of knee extension: shortened partial 0-50 deg at 80% 1RM, lengthened partial 40-90 deg at 55% 1RM, full 0-90 deg at 80% 1RM, control",
+  "finding": "vastus lateralis thickness: no difference between lengthened partial and full ROM at any site; both greater than shortened partial at 75% femur length (lengthened > shortened at 25%, full > shortened at 50%)",
+  "context": "Wolf et al., Int J Strength Cond 2023, doi 10.47206/ijsc.v3i1.182: full ROM slightly better for most outcomes (trivial), possible hypertrophy benefit of lengthened partials with a wide interval",
+  "limits": "small sample, one muscle and one exercise, 8 weeks, training status not stated on the record"
+ },
+ "segments": [
+  {
+   "start": 0.05,
+   "end": 3.34,
+   "text": "تدرون إن نصّ العدّة ممكن تبني عضل مثل العدّة الكاملة؟"
+  },
+  {
+   "start": 3.65,
+   "end": 4.48,
+   "text": "دراسة جديدة:"
+  },
+  {
+   "start": 4.76,
+   "end": 7.83,
+   "text": "خمسة وأربعين شخص، ثمان أسابيع على جهاز الرجل."
+  },
+  {
+   "start": 8.06,
+   "end": 12.98,
+   "text": "اللي سوّوا النص الأول من الحركة، والعضلة ممدودة، بوزن أخف بكثير،"
+  },
+  {
+   "start": 13.28,
+   "end": 15.74,
+   "text": "كبرت عضلتهم مثل اللي سوّوا الحركة كاملة."
+  },
+  {
+   "start": 16.01,
+   "end": 17.67,
+   "text": "أما النص الأخير من الحركة،"
+  },
+  {
+   "start": 17.86,
+   "end": 18.55,
+   "text": "فكان أضعف."
+  },
+  {
+   "start": 18.96,
+   "end": 21.65,
+   "text": "بس انتبهوا! دراسة صغيرة، على عضلة وحدة."
+  },
+  {
+   "start": 21.98,
+   "end": 24.14,
+   "text": "والحركة الكاملة تبقى الخيار الأضمن."
+  },
+  {
+   "start": 24.41,
+   "end": 26.0,
+   "text": "والمصدر قدامكم بالصورة."
+  }
+ ]
+}
