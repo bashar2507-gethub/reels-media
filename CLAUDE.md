@@ -36,7 +36,8 @@ media under `reels/`. To produce and publish a Reel, follow `docs/RUNBOOK.md` st
   every voice text. Written with diacritics: «مَرَحْ», «قَاعِدَتِي», «تَسْتَخْدِم», «يَقِلّ», «زِد», «قِف», «وامشِ»; Blanket's
   name is written in English («Blanket») so it is said «بلانكت». Replaced, never used: «العدّة» (read as equipment, العِدّة)
   → «الحركة» or «التكرار»; «الرجل» for the leg (read as man, الرَّجُل) → «الأرجل» (s003). Avoid any other word the voice
-  could read two ways; pick the unambiguous word or add diacritics.
+  could read two ways; pick the unambiguous word or add diacritics. Check every voice text first:
+  `python scripts/check_pronunciation.py content/<id>.json` (APPROVED_STEPS §15, RUNBOOK step 5.0).
 - Marah's voice (owner's choice, 2026-11-20): ElevenLabs «Nora S - Saudi Natural & Calm», voice_id
   `FZeLZd39ejvLgzR2gY0t`, model `eleven_v4`, Arabic, only for Marah's own lines and for the Reels she narrates (plan items with `"narrator": "marah"`,
   owner 2026-11-22). Every other narration and Blanket stay Jeddawi Echo.

@@ -189,6 +189,12 @@ the settings are `affiliate` in `content/plan.json`, and each planned item has `
 
 ## 5. Narration (ElevenLabs connector, about 1 credit per character)
 
+0. Pronunciation (owner, 2026-11-29; the rule is in `app/pronunciation.py`): before any take, run
+   `python scripts/check_pronunciation.py content/<id>.json` (and the dialogue spec for a dialogue Reel) and fix
+   every line it prints. Always diacritised: «مَرَحْ», «قَاعِدَتِي», «تَسْتَخْدِم», «يَقِلّ», «زِد», «قِف», «وامشِ».
+   Blanket's name is «Blanket» in the voice text and «بلانكت» in `show`. Never «العدّة» (→ «الحركة» or «التكرار»)
+   or «الرجل» for the leg (→ «الأرجل»). Read the text once more for any other word the voice could read two ways
+   and pick a clear word or add diacritics; the owner adds new words to the list.
 1. `creative_create_flow(name="UXOXU Reel <id>")`.
 2. `creative_generate_speech(flow_id, model_id="eleven_v4", voice_id="yXEnnEln9armDCyhkXcA",
    (or voice_id="FZeLZd39ejvLgzR2gY0t", Marah's «Nora S», when the item's `narrator` is `marah`; owner, 2026-11-22)
