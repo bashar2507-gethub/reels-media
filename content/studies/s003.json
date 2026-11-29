@@ -1,11 +1,11 @@
 {
  "id": "s003",
- "purpose": "Story for the «دراسات» highlight (owner, 2026-11-29, idea 1 of the weekly trends 2026-11-29): partial range of motion at long muscle lengths, Marah's voice (Nora S, eleven_v4, one take, 410 credits, [quickly] per paragraph).",
+ "purpose": "Story for the «دراسات» highlight (owner, 2026-11-29, idea 1 of the weekly trends 2026-11-29): partial range of motion at long muscle lengths, Marah's voice (Nora S, eleven_v4, one take, 410 credits, [quickly] per paragraph). Take 1 replaced at the owner's request by take 2 (411 credits): the voice read «العدّة» as equipment and «الرجل» as man, so «نصّ الحركة» and «جهاز الأرجل» are used instead.",
  "out_dir": "reels/studies/s003",
- "audio": "content/audio/studies/s003_marah.mp3",
+ "audio": "content/audio/studies/s003_marah_v2.mp3",
  "label": "دراسات  ·  03",
- "title": "نصّ العدّة تكفي؟",
- "subtitle": "دراسة صغيرة على جهاز الرجل… مو قاعدة",
+ "title": "نصّ الحركة تكفي؟",
+ "subtitle": "دراسة صغيرة على جهاز الأرجل… مو قاعدة",
  "source": [
   "McMahon G. et al., J Strength Cond Res, 2026",
   "doi: 10.1519/JSC.0000000000005561"
@@ -29,52 +29,42 @@
  "segments": [
   {
    "start": 0.05,
-   "end": 3.34,
-   "text": "تدرون إن نصّ العدّة ممكن تبني عضل مثل العدّة الكاملة؟"
+   "end": 3.4,
+   "text": "تدرون إن نصّ الحركة ممكن يبني عضل مثل الحركة الكاملة؟"
   },
   {
-   "start": 3.65,
-   "end": 4.48,
-   "text": "دراسة جديدة:"
+   "start": 3.73,
+   "end": 7.93,
+   "text": "دراسة جديدة: خمسة وأربعين شخص، ثمان أسابيع على جهاز الأرجل."
   },
   {
-   "start": 4.76,
-   "end": 7.83,
-   "text": "خمسة وأربعين شخص، ثمان أسابيع على جهاز الرجل."
-  },
-  {
-   "start": 8.06,
-   "end": 12.98,
+   "start": 8.18,
+   "end": 13.14,
    "text": "اللي سوّوا النص الأول من الحركة، والعضلة ممدودة، بوزن أخف بكثير،"
   },
   {
-   "start": 13.28,
-   "end": 15.74,
+   "start": 13.44,
+   "end": 15.98,
    "text": "كبرت عضلتهم مثل اللي سوّوا الحركة كاملة."
   },
   {
-   "start": 16.01,
-   "end": 17.67,
-   "text": "أما النص الأخير من الحركة،"
+   "start": 16.31,
+   "end": 18.78,
+   "text": "أما النص الأخير من الحركة، فكان أضعف."
   },
   {
-   "start": 17.86,
-   "end": 18.55,
-   "text": "فكان أضعف."
-  },
-  {
-   "start": 18.96,
-   "end": 21.65,
+   "start": 19.2,
+   "end": 21.81,
    "text": "بس انتبهوا! دراسة صغيرة، على عضلة وحدة."
   },
   {
-   "start": 21.98,
-   "end": 24.14,
+   "start": 22.2,
+   "end": 24.28,
    "text": "والحركة الكاملة تبقى الخيار الأضمن."
   },
   {
-   "start": 24.41,
-   "end": 26.0,
+   "start": 24.49,
+   "end": 25.96,
    "text": "والمصدر قدامكم بالصورة."
   }
  ]
