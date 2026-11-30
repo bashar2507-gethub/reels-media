@@ -1,8 +1,8 @@
 # Posting-time test (owner, 2026-11-30)
 
-Question: does a Reel published at 13:20 Asia/Riyadh get more views than one published at the usual 18:00?
+Question: does a Reel published at 13:10 Asia/Riyadh get more views than one published at the usual 18:00?
 
-- Test Reel: r031 (chest, Blanket), published 2026-11-30 13:20 on Instagram (447449259) and YouTube (447449457).
+- Test Reel: r031 (chest, Blanket), published 2026-11-30 13:10 on Instagram (447455622) and YouTube (447455717).
   This one Reel only; every other Reel stays at 18:00 (owner: "keep the rest of the schedule as it is").
 - Comparison Reels at 18:00: r040 (series intro, 2026-11-29) and r032 (back, Marah, planned 2026-12-02).
 - Snapshot of each Reel 24 hours after it went out, from Metricool, per network: views/plays, reach, likes,
