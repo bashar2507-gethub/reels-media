@@ -44,22 +44,33 @@ def mp4_args() -> list[str]:
 
 
 def render_frames(timeline: Timeline, visuals: dict[str, Path], spec: VideoSpec = SPEC,
-                  crossfade: float = 0.6, videos: dict[str, Path] | None = None,
+                  crossfade: float = 0.6, videos: dict[str, dict] | None = None,
                   workdir: Path | None = None) -> Iterator[np.ndarray]:
-    """`videos` (scene visual -> AI clip of one movement) makes that scene move: the clip is looped as
-    repetitions over the scene's whole time on screen, crossfades included; other scenes stay stills."""
+    """`videos` (scene visual -> {"file", optional "speed", "back_speed", "trim"}) makes that scene move: the AI
+    clip of the movement is looped as repetitions over the scene's whole time on screen, crossfades included;
+    other scenes stay stills."""
     scenes = timeline.scenes
     half = crossfade / 2
     motions = []
     for s in scenes:
         clip = (videos or {}).get(s.visual)
         if clip:
-            loop = (workdir or Path(clip).parent) / f"{s.visual}_loop.mp4"
-            prepare_rep_loop(Path(clip), loop, s.end - s.start + crossfade + 0.2, spec.width, spec.height, spec.fps)
+            src = Path(clip["file"])
+            loop = (workdir or src.parent) / f"{s.visual}_loop.mp4"
+            prepare_rep_loop(src, loop, s.end - s.start + crossfade + 0.2, spec.width, spec.height, spec.fps,
+                             speed=clip.get("speed", 2.0), back_speed=clip.get("back_speed", 1.25), trim=clip.get("trim"))
             motions.append(VideoMotion(loop, spec.width, spec.height, spec.fps))
         else:
             motions.append(StillMotion(visuals[s.visual], spec.width, spec.height, s.zoom, s.pan))
+    try:
+        yield from _frames(timeline, scenes, motions, spec, crossfade, half)
+    finally:
+        for m in motions:
+            if isinstance(m, VideoMotion):
+                m.close()
 
+
+def _frames(timeline: Timeline, scenes, motions, spec: VideoSpec, crossfade: float, half: float) -> Iterator[np.ndarray]:
     def progress(j: int, t: float) -> float:
         a, b = scenes[j].start - half, scenes[j].end + half
         return (t - a) / (b - a)
@@ -80,7 +91,7 @@ def render_frames(timeline: Timeline, visuals: dict[str, Path], spec: VideoSpec 
 
 
 def assemble(timeline: Timeline, visuals: dict[str, Path], ass_path: Path, out_path: Path,
-             spec: VideoSpec = SPEC, fonts_dir: Path = FONTS_DIR, videos: dict[str, Path] | None = None) -> Path:
+             spec: VideoSpec = SPEC, fonts_dir: Path = FONTS_DIR, videos: dict[str, dict] | None = None) -> Path:
     duration = f"{timeline.duration:.3f}"
     graph = (
         f"[0:v]ass=filename={filter_path(ass_path)}:fontsdir={filter_path(fonts_dir)}:shaping=complex,"

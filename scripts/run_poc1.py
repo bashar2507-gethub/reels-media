@@ -100,7 +100,7 @@ def main() -> int:
          "scenes": [asdict(s) for s in timeline.scenes]}, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
 
     started = time.time()
-    videos = {s["visual"]: ROOT / s["video_file"] for s in script["scenes"]
+    videos = {s["visual"]: {"file": ROOT / s["video_file"], **s.get("video_play", {})} for s in script["scenes"]
               if s.get("video_file") and (ROOT / s["video_file"]).is_file()}  # moving exercise scenes (2026-11-30)
     video = assemble(timeline, visuals, ass_path, out / f"{script['reel_id']}.mp4", videos=videos)
     cover_at = script.get("cover_at_seconds", 1.0)

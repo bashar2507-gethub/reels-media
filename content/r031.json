@@ -70,7 +70,12 @@
           "say": "الثاني: الضغط المائل، الـ Incline Press. ظهرك على المسند المائل، ادفع لفوق، وانزل بهدوء."
         }
       ],
-      "video_file": "assets/clips/r031_incline.mp4"
+      "video_file": "assets/clips/r031_incline.mp4",
+      "video_play": {
+        "speed": 1.2,
+        "back_speed": 1.0,
+        "trim": 3.0
+      }
     },
     {
       "id": "s4",
@@ -90,7 +95,11 @@
           "say": "الثالث: الفراشة، الـ Pec Deck. افتح ذراعينك وكوعك مثني شوي، وضمّها قدّام صدرك ببطء."
         }
       ],
-      "video_file": "assets/clips/r031_pecdeck.mp4"
+      "video_file": "assets/clips/r031_pecdeck.mp4",
+      "video_play": {
+        "speed": 1.0,
+        "back_speed": 1.0
+      }
     },
     {
       "id": "s5",
