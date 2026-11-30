@@ -9,3 +9,6 @@ Question: does a Reel published at 13:10 Asia/Riyadh get more views than one pub
   comments, saves, shares, average watch time where available. Rows go in `time_test_2026-11.json`.
 - Final comparison on 2026-12-07 (r031 at 7 days). One Reel is a single data point: topic and series position
   also differ, so the result is a hint, not proof. The owner decides the posting time from it.
+
+- Update 30 Nov: Metricool's monthly limit stopped the 13:10 posts. The owner posted on Instagram himself at about
+  13:55; YouTube goes out through Metricool on 1 Dec 13:10. The Instagram comparison uses the ~13:55 time.
