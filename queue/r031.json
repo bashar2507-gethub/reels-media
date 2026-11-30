@@ -51,7 +51,12 @@
      {
       "say": "الأول: جهاز ضغط الصدر، الـ Chest Press. ظهرك على المسند، ادفع المقابض لقدّام، ورجّع ببطء."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r031_chestpress.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 1.0
+    }
    },
    {
     "id": "s3",
@@ -70,7 +75,13 @@
      {
       "say": "الثاني: الضغط المائل، الـ Incline Press. ظهرك على المسند المائل، ادفع لفوق، وانزل بهدوء."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r031_incline.mp4",
+    "video_play": {
+     "speed": 1.2,
+     "back_speed": 1.0,
+     "trim": 3.0
+    }
    },
    {
     "id": "s4",
@@ -89,7 +100,12 @@
      {
       "say": "الثالث: الفراشة، الـ Pec Deck. افتح ذراعينك وكوعك مثني شوي، وضمّها قدّام صدرك ببطء."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r031_pecdeck.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 1.0
+    }
    },
    {
     "id": "s5",
@@ -194,5 +210,7 @@
  },
  "narration": {
   "note": "narration already in content/audio/r031_narration.mp3 and its words file (faster take, generation LOSebIoxTUXl8Lh3XS2u; owner approved the draft 2026-11-28 13:25)"
- }
+ },
+ "rerender_requested": "2026-11-30T09:57:53Z",
+ "rerender_reason": "owner 2026-11-30: exercise scenes s2-s4 move (Kling clips); rest unchanged"
 }
