@@ -43,12 +43,14 @@ class StillMotion:
 
 
 def prepare_rep_loop(src: Path, out: Path, seconds: float, out_w: int, out_h: int, fps: int = 30,
-                     speed: float = 2.0) -> Path:
+                     speed: float = 2.0, back_speed: float = 1.25) -> Path:
     """A moving exercise scene (owner, 2026-11-30): one AI clip from the start to the end of the movement,
-    sped up by `speed`, played forward then backward (one repetition), and repeated to cover `seconds`.
+    played forward at `speed`, then backward at the slower `back_speed` (the controlled return the scripts
+    ask for, «ورجّع ببطء»): one repetition, repeated to cover `seconds`.
     Scaled to cover the frame and centre-cropped. No audio. The narration is never touched."""
-    rep = f"setpts=PTS/{speed},fps={fps},scale={out_w}:{out_h}:force_original_aspect_ratio=increase,crop={out_w}:{out_h},setsar=1"
-    graph = (f"[0:v]{rep},split[a][b];[b]reverse[r];[a][r]concat=n=2:v=1[c];"
+    fit = f"scale={out_w}:{out_h}:force_original_aspect_ratio=increase,crop={out_w}:{out_h},setsar=1"
+    graph = (f"[0:v]{fit},split[a][b];[a]setpts=PTS/{speed},fps={fps}[f];"
+             f"[b]reverse,setpts=PTS/{back_speed},fps={fps}[r];[f][r]concat=n=2:v=1[c];"
              f"[c]loop=loop=-1:size=32767,trim=duration={seconds:.3f},setpts=PTS-STARTPTS[v]")
     tmp = out.with_name(out.stem + ".part.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", graph, "-map", "[v]", "-an",

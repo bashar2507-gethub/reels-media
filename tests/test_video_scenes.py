@@ -16,7 +16,7 @@ def _clip(path, seconds=1.0):
 def test_rep_loop_covers_scene_and_returns(tmp_path):
     src = tmp_path / "move.mp4"
     _clip(src, 2.0)
-    loop = prepare_rep_loop(src, tmp_path / "loop.mp4", 3.0, 54, 96, speed=2.0)
+    loop = prepare_rep_loop(src, tmp_path / "loop.mp4", 3.0, 54, 96, speed=2.0, back_speed=2.0)
     m = VideoMotion(loop, 54, 96)
     assert 85 <= m.count <= 92          # 3 s at 30 fps
     first = m.frame(0.0).copy()

@@ -273,6 +273,11 @@ or `images/refs/female_front_dark_headroom.png` for a scene with an overlay, and
    back to the viewer and the face not shown, so the working muscles are what you see (reference: the owner's
    photo IMG_3480, Magnific `huzSlpVvqL`). Start and end frames of one exercise share the machine, camera and
    scene, so a video model can move between them.
+6. Moving exercises (owner, 2026-11-30, first r031): an exercise scene may add `"video_file": "assets/clips/<id>_<name>.mp4"`,
+   a 5 s Kling 2.5 Turbo clip (ElevenLabs, about 2,121 credits) from the start frame to the end frame of the movement,
+   9:16, static camera. The renderer plays it as repetitions over the whole scene: forward at 2x, back at 1.25x
+   (`app/motion.py prepare_rep_loop`). Captions, narration, timing and the other scenes do not change. Keep the
+   clip in the repo through the Fetch Audio workflow before its signed link expires.
 
 ## 6. Render (GitHub Actions)
 
