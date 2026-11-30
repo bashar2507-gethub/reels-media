@@ -11,7 +11,7 @@ from typing import Iterator
 import numpy as np
 
 from .config import FONTS_DIR, SPEC, VideoSpec
-from .motion import StillMotion, smoothstep
+from .motion import StillMotion, VideoMotion, prepare_rep_loop, smoothstep
 from .timeline import Timeline
 
 
@@ -44,10 +44,21 @@ def mp4_args() -> list[str]:
 
 
 def render_frames(timeline: Timeline, visuals: dict[str, Path], spec: VideoSpec = SPEC,
-                  crossfade: float = 0.6) -> Iterator[np.ndarray]:
+                  crossfade: float = 0.6, videos: dict[str, Path] | None = None,
+                  workdir: Path | None = None) -> Iterator[np.ndarray]:
+    """`videos` (scene visual -> AI clip of one movement) makes that scene move: the clip is looped as
+    repetitions over the scene's whole time on screen, crossfades included; other scenes stay stills."""
     scenes = timeline.scenes
-    motions = [StillMotion(visuals[s.visual], spec.width, spec.height, s.zoom, s.pan) for s in scenes]
     half = crossfade / 2
+    motions = []
+    for s in scenes:
+        clip = (videos or {}).get(s.visual)
+        if clip:
+            loop = (workdir or Path(clip).parent) / f"{s.visual}_loop.mp4"
+            prepare_rep_loop(Path(clip), loop, s.end - s.start + crossfade + 0.2, spec.width, spec.height, spec.fps)
+            motions.append(VideoMotion(loop, spec.width, spec.height, spec.fps))
+        else:
+            motions.append(StillMotion(visuals[s.visual], spec.width, spec.height, s.zoom, s.pan))
 
     def progress(j: int, t: float) -> float:
         a, b = scenes[j].start - half, scenes[j].end + half
@@ -69,7 +80,7 @@ def render_frames(timeline: Timeline, visuals: dict[str, Path], spec: VideoSpec 
 
 
 def assemble(timeline: Timeline, visuals: dict[str, Path], ass_path: Path, out_path: Path,
-             spec: VideoSpec = SPEC, fonts_dir: Path = FONTS_DIR) -> Path:
+             spec: VideoSpec = SPEC, fonts_dir: Path = FONTS_DIR, videos: dict[str, Path] | None = None) -> Path:
     duration = f"{timeline.duration:.3f}"
     graph = (
         f"[0:v]ass=filename={filter_path(ass_path)}:fontsdir={filter_path(fonts_dir)}:shaping=complex,"
@@ -89,7 +100,7 @@ def assemble(timeline: Timeline, visuals: dict[str, Path], ass_path: Path, out_p
     reader = threading.Thread(target=lambda: errors.append(proc.stderr.read()), daemon=True)
     reader.start()
     try:
-        for frame in render_frames(timeline, visuals, spec):
+        for frame in render_frames(timeline, visuals, spec, videos=videos, workdir=out_path.parent):
             proc.stdin.write(frame.tobytes())
     except BrokenPipeError:
         pass

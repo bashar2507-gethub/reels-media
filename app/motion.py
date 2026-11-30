@@ -5,6 +5,7 @@ the stepping that FFmpeg's zoompan shows on slow zooms.
 """
 from __future__ import annotations
 
+import subprocess
 from pathlib import Path
 
 import numpy as np
@@ -39,3 +40,50 @@ class StillMotion:
         out = self.image.transform((self.out_w, self.out_h), Image.Transform.AFFINE, data,
                                    resample=Image.Resampling.BICUBIC)
         return np.asarray(out, dtype=np.uint8)
+
+
+def prepare_rep_loop(src: Path, out: Path, seconds: float, out_w: int, out_h: int, fps: int = 30,
+                     speed: float = 2.0) -> Path:
+    """A moving exercise scene (owner, 2026-11-30): one AI clip from the start to the end of the movement,
+    sped up by `speed`, played forward then backward (one repetition), and repeated to cover `seconds`.
+    Scaled to cover the frame and centre-cropped. No audio. The narration is never touched."""
+    rep = f"setpts=PTS/{speed},fps={fps},scale={out_w}:{out_h}:force_original_aspect_ratio=increase,crop={out_w}:{out_h},setsar=1"
+    graph = (f"[0:v]{rep},split[a][b];[b]reverse[r];[a][r]concat=n=2:v=1[c];"
+             f"[c]loop=loop=-1:size=32767,trim=duration={seconds:.3f},setpts=PTS-STARTPTS[v]")
+    tmp = out.with_name(out.stem + ".part.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", graph, "-map", "[v]", "-an",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(tmp)], check=True)
+    tmp.replace(out)
+    return out
+
+
+class VideoMotion:
+    """Frames of a prepared clip, read in order; `frame(progress)` maps 0..1 over the clip's length.
+    Asking for an earlier time repeats the last frame read (frames are only ever requested in order)."""
+
+    def __init__(self, clip: Path, out_w: int, out_h: int, fps: int = 30) -> None:
+        self.out_w, self.out_h, self.fps = out_w, out_h, fps
+        probe = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0",
+                                "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(clip)],
+                               check=True, capture_output=True, text=True).stdout.strip()
+        self.count = max(1, int(probe or 1))
+        self.proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(clip), "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                      "-s", f"{out_w}x{out_h}", "-"], stdout=subprocess.PIPE)
+        self.index = -1
+        self.last = np.zeros((out_h, out_w, 3), dtype=np.uint8)
+
+    def frame(self, progress: float) -> np.ndarray:
+        want = min(self.count - 1, max(0, int(min(max(progress, 0.0), 1.0) * (self.count - 1) + 0.5)))
+        size = self.out_w * self.out_h * 3
+        while self.index < want:
+            raw = self.proc.stdout.read(size)
+            if len(raw) < size:
+                self.index = want
+                break
+            self.last = np.frombuffer(raw, dtype=np.uint8).reshape(self.out_h, self.out_w, 3)
+            self.index += 1
+        return self.last
+
+    def close(self) -> None:
+        if self.proc.poll() is None:
+            self.proc.kill()

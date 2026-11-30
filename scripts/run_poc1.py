@@ -18,6 +18,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+ROOT = Path(__file__).resolve().parent.parent
 
 from app.audio_metrics import ARABIC_RATE_WPM, analyse  # noqa: E402
 from app.caption_qa import check_caption_order  # noqa: E402
@@ -99,7 +100,9 @@ def main() -> int:
          "scenes": [asdict(s) for s in timeline.scenes]}, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
 
     started = time.time()
-    video = assemble(timeline, visuals, ass_path, out / f"{script['reel_id']}.mp4")
+    videos = {s["visual"]: ROOT / s["video_file"] for s in script["scenes"]
+              if s.get("video_file") and (ROOT / s["video_file"]).is_file()}  # moving exercise scenes (2026-11-30)
+    video = assemble(timeline, visuals, ass_path, out / f"{script['reel_id']}.mp4", videos=videos)
     cover_at = script.get("cover_at_seconds", 1.0)
     from app import intro
     intro_info = None
