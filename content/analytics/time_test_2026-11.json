@@ -1,1 +1,35 @@
-{"test":"posting time 13:20 vs 18:00","snapshots":[]}
+{
+  "test": "posting time 13:20 vs 18:00",
+  "snapshots": [
+    {
+      "reel": "r040",
+      "network": "instagram",
+      "url": "https://www.instagram.com/reel/DgVHMVPAa8U/",
+      "published_at": "2026-11-29T18:09:51+03:00",
+      "taken_at": "2026-11-30T18:06:00+03:00",
+      "hours_after": 24.0,
+      "metrics": {
+        "views": 1296,
+        "reach": 1148,
+        "likes": 29,
+        "comments": 1,
+        "saves": 11,
+        "shares": 6,
+        "avg_watch_s": 9.002,
+        "retention": null,
+        "skip_rate_pct": 46.4
+      },
+      "source": "Metricool getAnalyticsDataByMetrics IGRE02,06,23,11,10,07,12,21,24,27,30"
+    },
+    {
+      "reel": "r040",
+      "network": "youtube",
+      "url": "https://www.youtube.com/shorts/OjqwR_7WTvo",
+      "published_at": "2026-11-29T18:00:00+03:00",
+      "taken_at": "2026-11-30T18:06:00+03:00",
+      "hours_after": 24.0,
+      "metrics": null,
+      "note": "Metricool returned no rows for YouTube videos published 29-30 Nov (YouTube analytics lag a day or two); fill in later."
+    }
+  ]
+}
