@@ -30,6 +30,37 @@
       "hours_after": 24.0,
       "metrics": null,
       "note": "Metricool returned no rows for YouTube videos published 29-30 Nov (YouTube analytics lag a day or two); fill in later."
+    },
+    {
+      "reel": "r031",
+      "network": "instagram",
+      "url": "https://www.instagram.com/reel/DgXMko8RqXr/",
+      "published_at": "2026-11-30T13:32:48+03:00",
+      "taken_at": "2026-12-01T14:00:00+03:00",
+      "hours_after": 24.5,
+      "metrics": {
+        "views": 1458,
+        "reach": 1331,
+        "likes": 36,
+        "comments": 7,
+        "saves": 12,
+        "shares": 5,
+        "avg_watch_s": 13.995,
+        "retention": null,
+        "skip_rate_pct": 39.1
+      },
+      "note": "Posted manually by the owner; Metricool gives 13:32 Riyadh (the owner remembered ~13:55).",
+      "source": "Metricool getAnalyticsDataByMetrics IGRE02,06,23,11,10,07,12,21,24,27,30"
+    },
+    {
+      "reel": "r031",
+      "network": "youtube",
+      "url": "https://www.youtube.com/shorts/xlxj5KeBaQ4",
+      "published_at": "2026-12-01T13:10:00+03:00",
+      "taken_at": null,
+      "hours_after": null,
+      "metrics": null,
+      "note": "Published 1 Dec 13:10 via Metricool, a day after Instagram; YouTube 24 h snapshot later (analytics lag)."
     }
   ]
 }

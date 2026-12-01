@@ -12,3 +12,8 @@ Question: does a Reel published at 13:10 Asia/Riyadh get more views than one pub
 
 - Update 30 Nov: Metricool's monthly limit stopped the 13:10 posts. The owner posted on Instagram himself at about
   13:55; YouTube goes out through Metricool on 1 Dec 13:10. The Instagram comparison uses the ~13:55 time.
+
+- Update 1 Dec: Metricool analytics give the Instagram post time as 13:32 Riyadh (not ~13:55). At 24.5 h r031 had
+  1,458 views, 1,331 reach, 36 likes, 7 comments, 12 saves, 5 shares, 14.0 s average watch, 39.1% skip rate;
+  r040 at 24 h (18:09): 1,296 views, 1,148 reach, 29 likes, 1 comment, 11 saves, 6 shares, 9.0 s, 46.4%.
+  YouTube r031 went out on 1 Dec 13:10 (https://www.youtube.com/shorts/xlxj5KeBaQ4). One Reel is only a hint.
