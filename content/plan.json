@@ -635,12 +635,13 @@
       "narrator": "marah",
       "episode": 2,
       "next_episode": "المقطع الجاي عن الأكتاف بتقديم بلانكت",
-      "publish_on": "2026-12-03",
-      "scheduled_for": "2026-12-03 18:00 Asia/Riyadh",
+      "publish_on": "2026-12-02",
+      "scheduled_for": "2026-12-02 18:00 Asia/Riyadh (owner moved it to today)",
       "metricool_post_ids": {
-        "instagram": 451048757,
-        "youtube": 451048925
-      }
+        "instagram": 451051728,
+        "youtube": 451051859
+      },
+      "cover": "reels/r032/r032-cover-designed.jpg (Instagram custom thumbnail)"
     },
     {
       "id": "r033",
