@@ -1,0 +1,49 @@
+{
+  "reel_id": "r032",
+  "passed": true,
+  "run_id": "46860235251",
+  "built_at": "2026-12-02T10:22:16Z",
+  "build_seconds": 191,
+  "log_tail": " s window) [instagram]\n  PASS duration_instagram     48.47 s                            limit: 3 s to 15 min [instagram]\n  PASS duration_autopublish   48.47 s                            limit: 3 s to 15 min (Metricool help centre) [metricool]\n  PASS duration_target        48.47 s                            limit: 40-60 s [internal]\n  PASS audio_codec            aac                                limit: AAC [instagram]\n  PASS audio_sample_rate      48000 Hz                           limit: <= 48 kHz [instagram]\n  PASS audio_channels         2                                  limit: mono or stereo [instagram]\n  PASS audio_bitrate          126 kbps                           limit: 128 kbps [instagram]\n  PASS loudness               -17.3 LUFS                         limit: -16 +/- 2 LUFS [internal]\n  PASS true_peak              -1.2 dBTP                          limit: <= -1.0 dBTP [internal]\n  PASS no_long_silence        0 gaps                             limit: no silence >= 1.5 s [internal]\n  PASS av_duration_match      video 48.40 s, audio 48.47 s       limit: <= 0.1 s apart [internal]\n  PASS decodes_cleanly        no errors                          limit: full decode [internal]\n  PASS captions_rtl_order     26 positions checked               limit: highlight follows right-to-left reading [internal]\n  PASS speaking_rate          135 wpm                            limit: 100-160 Arabic words per minute [internal]\nvisuals: 7 AI, 0 procedural\nMEDIA GATE: PASSED | warnings: none\n",
+  "checks": "27/27",
+  "failed_checks": [],
+  "warnings": [],
+  "visuals": {
+    "ai": [
+      "r032-s1",
+      "r032-s2",
+      "r032-s3",
+      "r032-s4",
+      "r032-s5",
+      "r032-s6",
+      "r032-s7"
+    ],
+    "fallback": [],
+    "errors": {},
+    "token": {
+      "set": true,
+      "hf_prefix": true,
+      "length": 37,
+      "trimmed": false
+    }
+  },
+  "duration_s": 40.91,
+  "wpm": 135,
+  "video": "reels/r032/r032-video-d12bc38fe5.mp4",
+  "video_sha256": "d12bc38fe53ade83e13736fc27ac2ec8d7b027c77b507bf0e09b23885bebc093",
+  "video_bytes": 19045913,
+  "cover": "reels/r032/r032-cover-8a57155406.jpg",
+  "cover_sha256": "8a57155406ab31e44f8e100514976916132257b05c1a49ec8463263030b13497",
+  "cover_bytes": 129488,
+  "cover_at_seconds": 2.47,
+  "intro": {
+    "file": "assets/intro/marah_moment.mp4",
+    "offset_s": 1.267,
+    "position": "start",
+    "transition": "flash"
+  },
+  "outro": {
+    "file": "assets/outro/marah_outro.mp4",
+    "duration_s": 6.4
+  }
+}
