@@ -615,7 +615,7 @@
         "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
         "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
       ],
-      "status": "planned",
+      "status": "queued",
       "category": "muscle",
       "hook_type": "how_many",
       "series": "تمرين العضلة",
@@ -634,7 +634,8 @@
       },
       "narrator": "marah",
       "episode": 2,
-      "next_episode": "المقطع الجاي عن الأكتاف بتقديم بلانكت"
+      "next_episode": "المقطع الجاي عن الأكتاف بتقديم بلانكت",
+      "publish_on": "2026-12-03"
     },
     {
       "id": "r033",

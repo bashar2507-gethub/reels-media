@@ -1,6 +1,6 @@
 {
  "reel_id": "r032",
- "status": "SCRIPTED",
+ "status": "QUEUED",
  "evidence_status": "REVIEWED",
  "evidence": "content/evidence/r032.json",
  "language": "ar",
@@ -29,7 +29,7 @@
     0.0,
     -0.1
    ],
-   "image_file": "images/r032-char/s1.jpg",
+   "image_file": "images/magnific/marah_point_gym.jpg",
    "sentences": [
     {
      "say": "كم جهاز يحتاج ظهرك؟ ثلاثة بس!",
@@ -49,7 +49,7 @@
     0.0,
     0.0
    ],
-   "image_file": "images/r032-char/s2.jpg",
+   "image_file": "images/elevenlabs/r032_v_pulldown_end_b.png",
    "sentences": [
     {
      "say": "الأول: السحب العالي، الـ Lat Pulldown. امسك البار وكفوفك لقدّام، أعرض شوي من كتوفك، اسحبه لأعلى صدرك، ورجّعه ببطء."
@@ -73,7 +73,7 @@
     0.0,
     0.0
    ],
-   "image_file": "images/r032-char/s3.jpg",
+   "image_file": "images/elevenlabs/r032_v_row_start_b.png",
    "sentences": [
     {
      "say": "الثاني: السحب الأرضي، الـ Seated Cable Row. ظهرك مستقيم، اسحب المقبض لبطنك، وضم كتوفك لورا."
@@ -97,7 +97,7 @@
     0.0,
     0.0
    ],
-   "image_file": "images/r032-char/s4.jpg",
+   "image_file": "images/elevenlabs/r032_v_assist_start_a.png",
    "sentences": [
     {
      "say": "الثالث: العقلة المساعدة، الـ Assisted Pull-up. ركبك على المسند، واسحب نفسك لين ذقنك فوق البار، وانزل بهدوء."
@@ -121,7 +121,7 @@
     0.0,
     0.0
    ],
-   "image_file": "images/r032-char/s5.jpg",
+   "image_file": "images/magnific/marah_pulldown_end_1.jpg",
    "sentences": [
     {
      "say": "لكل جهاز ثلاث مجموعات، من ثمانية لاثنعش تكرار،",
@@ -155,7 +155,7 @@
     0.0,
     0.0
    ],
-   "image_file": "images/r032-char/s6.jpg",
+   "image_file": "images/magnific/marah_assist_after_2.jpg",
    "sentences": [
     {
      "say": "زِد الوزن إذا كمّلت الاثنعش بسهولة، وفي العقلة قلّل المساعدة. ولتفاصيل الوزن والراحة شوف الكابشن."
@@ -174,7 +174,7 @@
     0.0,
     -0.1
    ],
-   "image_file": "images/r032-char/s7.jpg",
+   "image_file": "images/magnific/marah_cheeks_b_gymbg.jpg",
    "sentences": [
     {
      "say": "احفظه عندك، وتابعنا للتمرين الجاي."
