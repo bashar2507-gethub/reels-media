@@ -54,7 +54,12 @@
     {
      "say": "الأول: السحب العالي، الـ Lat Pulldown. امسك البار وكفوفك لقدّام، أعرض شوي من كتوفك، اسحبه لأعلى صدرك، ورجّعه ببطء."
     }
-   ]
+   ],
+   "video_file": "assets/clips/r032_pulldown.mp4",
+   "video_play": {
+    "speed": 1.0,
+    "back_speed": 1.0
+   }
   },
   {
    "id": "s3",
@@ -73,7 +78,12 @@
     {
      "say": "الثاني: السحب الأرضي، الـ Seated Cable Row. ظهرك مستقيم، اسحب المقبض لبطنك، وضم كتوفك لورا."
     }
-   ]
+   ],
+   "video_file": "assets/clips/r032_row.mp4",
+   "video_play": {
+    "speed": 1.0,
+    "back_speed": 1.0
+   }
   },
   {
    "id": "s4",
@@ -92,7 +102,12 @@
     {
      "say": "الثالث: العقلة المساعدة، الـ Assisted Pull-up. ركبك على المسند، واسحب نفسك لين ذقنك فوق البار، وانزل بهدوء."
     }
-   ]
+   ],
+   "video_file": "assets/clips/r032_assist.mp4",
+   "video_play": {
+    "speed": 1.0,
+    "back_speed": 1.0
+   }
   },
   {
    "id": "s5",
