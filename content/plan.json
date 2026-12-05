@@ -665,7 +665,7 @@
         "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
         "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
       ],
-      "status": "queued",
+      "status": "scheduled",
       "category": "muscle",
       "hook_type": "mistake",
       "series": "تمرين العضلة",
@@ -681,7 +681,13 @@
       "episode": 3,
       "next_episode": "المقطع الجاي عن الرجل الأمامية بتقديم مرح",
       "publish_on": "2026-12-05",
-      "production_note": "Scheduled run 2026-12-05: still images (Magnific) for the shoulder press and reverse pec deck; the cable lateral raise image failed twice (wrong movement), so scene 3 shows Blanket beside the cable tower instead; no Kling clips. next_episode said «الرجل الأمامية» (banned word), so the caption says «الفخذ الأمامي»."
+      "production_note": "Scheduled run 2026-12-05: still images (Magnific) for the shoulder press and reverse pec deck; the cable lateral raise image failed twice (wrong movement), so scene 3 shows Blanket beside the cable tower instead; no Kling clips. next_episode said «الرجل الأمامية» (banned word), so the caption says «الفخذ الأمامي».",
+      "scheduled_for": "2026-12-05 18:00 Asia/Riyadh",
+      "metricool_post_ids": {
+        "instagram": 455403130,
+        "youtube": 455403267
+      },
+      "video": "reels/r033/r033-video-577b9e7fd1.mp4"
     },
     {
       "id": "r034",
