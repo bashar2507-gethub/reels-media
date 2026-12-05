@@ -1,0 +1,73 @@
+{
+ "reel_id": "r033",
+ "reviewed_on": "2026-12-05",
+ "method": "Campos 2020 full text read on PMC (PMC7706677); de Azevedo Franke 2015 record read on BISp-Surf (PubMed 24947920 did not load); ACSM 2009, Singer 2024, Helms 2016 and Lopez 2021 as verified for r031/r032. Owner policy from r031: the video names each machine and how to use it, then sets, reps, rest and progression; studies only in the caption.",
+ "claims": [
+  {
+   "claim_id": "r033-c1",
+   "claim": "The shoulder press activated the front deltoid most; the lateral raise activated the side deltoid as much as the press and far more than the bench press, so the press alone leaves the side deltoid short.",
+   "source_title": "Different Shoulder Exercises Affect the Activation of Deltoid Portions in Resistance-Trained Individuals",
+   "authors": "Campos YAC, Vianna JM, Guimarães MP, Oliveira JLD, Hernández-Mosqueira C, da Silva SF, Marchetti PH",
+   "year": 2020,
+   "journal": "J Hum Kinet 75:5-14",
+   "DOI_or_URL": "https://doi.org/10.2478/hukin-2020-0033 | PMID 33312291 | PMC7706677",
+   "study_type": "Within-subject surface EMG study, 13 resistance-trained men, 12 reps at 60% 1RM",
+   "finding": "Anterior deltoid: shoulder press 33.3% MVIC > bench press 21.4%, lateral raise 21.2%, fly 18.8%. Medial deltoid: lateral raise 30.3% and shoulder press 27.9% (no difference) >> bench press 5%, fly 3.4%. Measured activity, not growth."
+  },
+  {
+   "claim_id": "r033-c2",
+   "claim": "The reverse pec deck activated the rear deltoid more than the seated row and the inclined lat pull-down.",
+   "source_title": "Analysis of anterior, middle and posterior deltoid activation during single and multijoint exercises",
+   "authors": "de Azevedo Franke R, Ehlers Botton C, Rodrigues R, Silveira Pinto R, Silveira Lima C",
+   "year": 2015,
+   "journal": "J Sports Med Phys Fitness 55(7-8):714-721",
+   "DOI_or_URL": "PMID 24947920 | https://www.bisp-surf.de/Record/PU201602000372",
+   "study_type": "Surface EMG study, 12 resistance-trained men",
+   "finding": "Posterior deltoid activation was greatest in the reverse peck deck (P=0.001) vs seated row and inclined lat pull-down. Measured activity, not growth."
+  },
+  {
+   "claim_id": "r031-c2",
+   "claim": "Beginners: 3 sets of 8-12 repetitions; increase the load by about 2-10% when the top of the range is exceeded.",
+   "source_title": "Progression models in resistance training for healthy adults",
+   "authors": "American College of Sports Medicine",
+   "year": 2009,
+   "journal": "Med Sci Sports Exerc 41(3):687-708",
+   "DOI_or_URL": "PMID 19204579",
+   "study_type": "Position stand",
+   "finding": "Novice: 1-3 sets of 8-12 repetitions; 2-10% load increase when 1-2 reps over the target can be done on two consecutive sessions."
+  },
+  {
+   "claim_id": "r031-c3",
+   "claim": "Rest about 90-120 s between sets: rest longer than 60 s gave a small hypertrophy benefit, with no clear difference beyond about 90 s.",
+   "source_title": "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy",
+   "authors": "Singer A, Wolf M, Generoso L, et al., Schoenfeld BJ",
+   "year": 2024,
+   "journal": "Front Sports Act Living 6:1429789",
+   "DOI_or_URL": "https://doi.org/10.3389/fspor.2024.1429789 | PMID 39205815",
+   "study_type": "Systematic review with Bayesian meta-analysis",
+   "finding": "Small hypertrophic benefit for inter-set rest >60 s; no appreciable difference beyond 90 s (abstract read on frontiersin.org)."
+  },
+  {
+   "claim_id": "r031-c4",
+   "claim": "Pick a load that leaves about 2-3 repetitions in reserve (practical guidance, caption only).",
+   "source_title": "Application of the Repetitions in Reserve-Based Rating of Perceived Exertion Scale for Resistance Training",
+   "authors": "Helms ER, Cronin J, Storey A, Zourdos MC",
+   "year": 2016,
+   "journal": "Strength Cond J 38(4):42-49",
+   "DOI_or_URL": "doi:10.1519/SSC.0000000000000218",
+   "study_type": "Practical review",
+   "finding": "RIR-based scale for choosing and adjusting load."
+  },
+  {
+   "claim_id": "r031-c5",
+   "claim": "Muscle growth was similar across low, moderate and high loads; strength rose more with moderate and high loads, so 8-12 reps is a practical middle (caption only).",
+   "source_title": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis",
+   "authors": "Lopez P, Radaelli R, Taaffe DR, Newton RU, Galvão DA, Trajano GS, Teodoro JL, Kraemer WJ, Häkkinen K, Pinto RS",
+   "year": 2021,
+   "journal": "Med Sci Sports Exerc 53(6):1206-1216",
+   "DOI_or_URL": "doi:10.1249/MSS.0000000000002585 | PMID 33433148 | https://pmc.ncbi.nlm.nih.gov/articles/pmc8126497",
+   "study_type": "Systematic review and network meta-analysis: 28 studies, 747 healthy adults",
+   "finding": "No differences in hypertrophy between loads (low >15RM, moderate 9-15RM, high <=8RM); strength gains superior for high and moderate vs low load."
+  }
+ ]
+}
