@@ -1,193 +1,204 @@
 {
-  "reel_id": "r033",
-  "status": "QUEUED",
-  "evidence_status": "REVIEWED",
-  "evidence": "content/evidence/r033.json",
-  "language": "ar",
-  "cover_at_seconds": 1.2,
-  "character": "The Blanket",
-  "narrator": "blanket",
-  "intro_position": "after_hook",
-  "intro_transition": "flash",
-  "hook_type": "mistake",
-  "template": "C",
-  "series_label": "تمرين العضلة · 3",
-  "target_s": [
-    40,
-    60
-  ],
-  "outro": "marah",
-  "scenes": [
+ "reel_id": "r033",
+ "status": "QUEUED",
+ "evidence_status": "REVIEWED",
+ "evidence": "content/evidence/r033.json",
+ "language": "ar",
+ "cover_at_seconds": 1.2,
+ "character": "The Blanket",
+ "narrator": "blanket",
+ "intro_position": "after_hook",
+ "intro_transition": "flash",
+ "hook_type": "mistake",
+ "template": "C",
+ "series_label": "تمرين العضلة · 3",
+ "target_s": [
+  40,
+  60
+ ],
+ "outro": "marah",
+ "scenes": [
+  {
+   "id": "s1",
+   "visual": "r033-s1",
+   "fallback": "scale",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pan": [
+    0.0,
+    -0.1
+   ],
+   "image_file": "images/magnific/blanket_shoulderpress_b.jpg",
+   "sentences": [
     {
-      "id": "s1",
-      "visual": "r033-s1",
-      "fallback": "scale",
-      "zoom": [
-        1.0,
-        1.1
-      ],
-      "pan": [
-        0.0,
-        -0.1
-      ],
-      "image_file": "images/magnific/blanket_shoulderpress_b.jpg",
-      "sentences": [
-        {
-          "say": "أكتاف عريضة؟ لا تكتفي بالضغط بس.",
-          "style": "title"
-        }
-      ]
-    },
-    {
-      "id": "s2",
-      "visual": "r033-s2",
-      "fallback": "flow",
-      "zoom": [
-        1.0,
-        1.07
-      ],
-      "pan": [
-        0.0,
-        0.0
-      ],
-      "image_file": "images/magnific/blanket_shoulderpress_a.jpg",
-      "sentences": [
-        {
-          "say": "الأول: جهاز ضغط الكتف، الـ Shoulder Press. ظهرك على المسند، ادفع المقابض لفوق، ونزّلها ببطء."
-        }
-      ]
-    },
-    {
-      "id": "s3",
-      "visual": "r033-s3",
-      "fallback": "flow",
-      "zoom": [
-        1.0,
-        1.06
-      ],
-      "pan": [
-        0.0,
-        0.0
-      ],
-      "image_file": "images/magnific/blanket_machine_b_gymbg.jpg",
-      "sentences": [
-        {
-          "say": "الثاني: الرفرفة الجانبية بالكيبل، الـ Cable Lateral Raise. ارفع ذراعك على جنب لين مستوى كتفك، ونزّلها بهدوء."
-        }
-      ]
-    },
-    {
-      "id": "s4",
-      "visual": "r033-s4",
-      "fallback": "flow",
-      "zoom": [
-        1.0,
-        1.06
-      ],
-      "pan": [
-        0.0,
-        0.0
-      ],
-      "image_file": "images/magnific/blanket_reversefly_a.jpg",
-      "sentences": [
-        {
-          "say": "الثالث: الفراشة العكسية، الـ Reverse Pec Deck. صدرك على المسند، افتح ذراعينك لورا، ورجّعها ببطء."
-        }
-      ]
-    },
-    {
-      "id": "s5",
-      "visual": "r033-s5",
-      "fallback": "dumbbell",
-      "zoom": [
-        1.0,
-        1.04
-      ],
-      "pan": [
-        0.1,
-        0.0
-      ],
-      "image_file": "images/r031-char/s5_duo_low.jpg",
-      "sentences": [
-        {
-          "say": "لكل جهاز ثلاث مجموعات، من ثمانية لاثنعش تكرار،",
-          "overlay": {
-            "big": "3 × 8–12",
-            "small": "مجموعات × تكرارات لكل جهاز",
-            "from": "ثلاث",
-            "y": 330
-          }
-        },
-        {
-          "say": "وراحة دقيقة ونص لدقيقتين بينها.",
-          "overlay": {
-            "big": "1:30–2:00",
-            "small": "دقيقة راحة بين المجموعات",
-            "from": "دقيقة",
-            "y": 330
-          }
-        }
-      ]
-    },
-    {
-      "id": "s6",
-      "visual": "r033-s6",
-      "fallback": "scale",
-      "zoom": [
-        1.0,
-        1.06
-      ],
-      "pan": [
-        0.0,
-        0.0
-      ],
-      "image_file": "images/magnific/blanket_machine_a_gymbg.jpg",
-      "sentences": [
-        {
-          "say": "زِد الوزن إذا كمّلت الاثنعش بسهولة، ولتفاصيل الوزن والراحة شوف الكابشن."
-        }
-      ]
-    },
-    {
-      "id": "s7",
-      "visual": "r033-s7",
-      "fallback": "bookmark",
-      "zoom": [
-        1.0,
-        1.08
-      ],
-      "pan": [
-        0.0,
-        -0.1
-      ],
-      "image_file": "images/magnific/test1_duo_standing_b.jpg",
-      "sentences": [
-        {
-          "say": "احفظه عندك، وتابعنا للتمرين الجاي."
-        }
-      ]
+     "say": "أكتاف عريضة؟ لا تكتفي بالضغط بس.",
+     "style": "title"
     }
-  ],
-  "post": {
-    "networks": [
-      "instagram",
-      "youtube"
-    ],
-    "cover_ms": 1200,
-    "ai_generated_label": true,
-    "youtube_title": "تمرين الأكتاف على أجهزة الجيم: 3 أجهزة تكفيك",
-    "youtube_tags": [
-      "تمرين أكتاف",
-      "تمارين الأكتاف بالأجهزة",
-      "تمارين الأجهزة",
-      "أجهزة الجيم",
-      "بناء العضلات",
-      "تمارين للمبتدئين",
-      "جيم",
-      "بلانكت"
-    ],
-    "caption": "أكتاف عريضة؟ لا تكتفي بجهاز الضغط بس 💪\n\nالحلقة الثالثة من سلسلة «تمرين العضلة»: الأكتاف على أجهزة الجيم، مع بلانكت.\n\n1️⃣ جهاز ضغط الكتف (Shoulder Press): ظهرك على المسند، ادفع المقابض لفوق، ونزّلها ببطء\n2️⃣ الرفرفة الجانبية بالكيبل (Cable Lateral Raise): ارفع ذراعك على جنب لين مستوى كتفك، ونزّلها بهدوء\n3️⃣ الفراشة العكسية (Reverse Pec Deck): صدرك على المسند، افتح ذراعينك لورا، ورجّعها ببطء\n\n📋 لكل جهاز: 3 مجموعات × 8–12 تكرار، وراحة دقيقة ونص لدقيقتين بين المجموعات.\n\n🏋️ كيف تختار وزنك؟ اختر وزن تقدر ترفعه 8–12 مرة بشكل صحيح، ويبقى معك تكرارين أو ثلاثة قبل ما تعجز. إذا كمّلت 12 تكرار بسهولة في مجموعتين ورا بعض، زِد الوزن شوي (تقريبًا 2–10%).\n\n🎯 ليش ثلاثة أجهزة؟ دراسة سنة 2020 (13 متدربًا) قاست نشاط الكتف: الضغط شغّل الكتف الأمامي أكثر شيء، والرفرفة الجانبية شغّلت الكتف الجانبي بقدر الضغط وأكثر بكثير من تمرين الصدر. ودراسة سنة 2015 (12 متدربًا): الفراشة العكسية شغّلت الكتف الخلفي أكثر من السحب الأرضي والسحب العالي. الدراستان قاستا نشاط العضلة، مو النمو نفسه.\n\n⏱️ ليش دقيقة ونص لدقيقتين؟ مراجعة منهجية سنة 2024 لقت فايدة بسيطة للنمو العضلي لما تكون الراحة أكثر من دقيقة، وما لقت فرق واضح بعد الدقيقة ونص.\n\n🔢 ليش 8–12 تكرار؟ مراجعة منهجية سنة 2021 (28 دراسة، 747 شخصًا): النمو العضلي متقارب مع الأوزان الخفيفة والمتوسطة والثقيلة، والقوة زادت أكثر مع المتوسطة والثقيلة.\n\n📅 المقطع الجاي: الفخذ الأمامي بتقديم مرح.\n\n💬 وش أصعب جهاز أكتاف عليك؟ شاركنا في التعليقات.\n🔖 احفظ المقطع عشان ترجع له في الجيم، وأرسله لصديق يتمرن معك.\n➕ تابع الحساب عشان ما تفوتك ولا عضلة.\n\nالمصادر:\nCampos YAC et al., J Hum Kinet, 2020 (75:5)\nde Azevedo Franke R et al., J Sports Med Phys Fitness, 2015 (55:714)\nLopez P et al., Med Sci Sports Exerc, 2021 (53:1206)\nSinger A et al., Front Sports Act Living, 2024 (6:1429789)\nACSM Position Stand, Med Sci Sports Exerc, 2009\n\nمعلومات عامة للتثقيف، ولا تغني عن استشارة مختص.\n\n#تمرين_أكتاف #تمارين_الأجهزة #بناء_العضلات #جيم #تمارين_للمبتدئين",
-    "first_comment": "💬 وش أصعب جهاز أكتاف عليك؟ شاركنا في التعليقات.",
-    "youtube_description": "تمرين الأكتاف على أجهزة الجيم في ثلاثة أجهزة: ضغط الكتف (Shoulder Press) للكتف الأمامي، والرفرفة الجانبية بالكيبل (Cable Lateral Raise) للكتف الجانبي، والفراشة العكسية (Reverse Pec Deck) للكتف الخلفي. لكل جهاز 3 مجموعات من 8 إلى 12 تكرار، مع راحة دقيقة ونص لدقيقتين، وزِد الوزن شوي لما تكمّل 12 بسهولة.\n\n💬 وش أصعب جهاز أكتاف عليك؟ شاركنا في التعليقات.\n👍 إذا أفادك المقطع اضغط إعجاب، وأرسله لصديق يتمرن معك.\n🔔 اشترك في القناة عشان ما تفوتك ولا عضلة.\n\nالمصادر:\nCampos YAC et al., J Hum Kinet, 2020 (75:5)\nde Azevedo Franke R et al., J Sports Med Phys Fitness, 2015 (55:714)\nLopez P et al., Med Sci Sports Exerc, 2021 (53:1206)\nSinger A et al., Front Sports Act Living, 2024 (6:1429789)\nACSM Position Stand, Med Sci Sports Exerc, 2009\n\nمعلومات عامة للتثقيف، ولا تغني عن استشارة مختص.\n\n#تمرين_أكتاف #تمارين_الأجهزة #جيم"
+   ]
+  },
+  {
+   "id": "s2",
+   "visual": "r033-s2",
+   "fallback": "flow",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "image_file": "images/magnific/blanket_shoulderpress_a.jpg",
+   "sentences": [
+    {
+     "say": "الأول: جهاز ضغط الكتف، الـ Shoulder Press. ظهرك على المسند، ادفع المقابض لفوق، ونزّلها ببطء."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "visual": "r033-s3",
+   "fallback": "flow",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "image_file": "images/magnific/blanket_machine_b_gymbg.jpg",
+   "sentences": [
+    {
+     "say": "الثاني: الرفرفة الجانبية بالكيبل، الـ Cable Lateral Raise. ارفع ذراعك على جنب لين مستوى كتفك، ونزّلها بهدوء."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "visual": "r033-s4",
+   "fallback": "flow",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "image_file": "images/magnific/blanket_reversefly_a.jpg",
+   "sentences": [
+    {
+     "say": "الثالث: الفراشة العكسية، الـ Reverse Pec Deck. صدرك على المسند، افتح ذراعينك لورا، ورجّعها ببطء."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "visual": "r033-s5",
+   "fallback": "dumbbell",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "pan": [
+    0.1,
+    0.0
+   ],
+   "image_file": "images/r031-char/s5_duo_low.jpg",
+   "sentences": [
+    {
+     "say": "لكل جهاز ثلاث مجموعات، من ثمانية لاثنعش تكرار،",
+     "overlay": {
+      "big": "3 × 8–12",
+      "small": "مجموعات × تكرارات لكل جهاز",
+      "from": "ثلاث",
+      "y": 330
+     }
+    },
+    {
+     "say": "وراحة دقيقة ونص لدقيقتين بينها.",
+     "overlay": {
+      "big": "1:30–2:00",
+      "small": "دقيقة راحة بين المجموعات",
+      "from": "دقيقة",
+      "y": 330
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "visual": "r033-s6",
+   "fallback": "scale",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "image_file": "images/magnific/blanket_machine_a_gymbg.jpg",
+   "sentences": [
+    {
+     "say": "زِد الوزن إذا كمّلت الاثنعش بسهولة، ولتفاصيل الوزن والراحة شوف الكابشن."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "visual": "r033-s7",
+   "fallback": "bookmark",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.0,
+    -0.1
+   ],
+   "image_file": "images/magnific/test1_duo_standing_b.jpg",
+   "sentences": [
+    {
+     "say": "احفظه عندك، وتابعنا للتمرين الجاي."
+    }
+   ]
   }
+ ],
+ "post": {
+  "networks": [
+   "instagram",
+   "youtube"
+  ],
+  "cover_ms": 1200,
+  "ai_generated_label": true,
+  "youtube_title": "تمرين الأكتاف على أجهزة الجيم: 3 أجهزة تكفيك",
+  "youtube_tags": [
+   "تمرين أكتاف",
+   "تمارين الأكتاف بالأجهزة",
+   "تمارين الأجهزة",
+   "أجهزة الجيم",
+   "بناء العضلات",
+   "تمارين للمبتدئين",
+   "جيم",
+   "بلانكت"
+  ],
+  "caption": "أكتاف عريضة؟ لا تكتفي بجهاز الضغط بس 💪\n\nالحلقة الثالثة من سلسلة «تمرين العضلة»: الأكتاف على أجهزة الجيم، مع بلانكت.\n\n1️⃣ جهاز ضغط الكتف (Shoulder Press): ظهرك على المسند، ادفع المقابض لفوق، ونزّلها ببطء\n2️⃣ الرفرفة الجانبية بالكيبل (Cable Lateral Raise): ارفع ذراعك على جنب لين مستوى كتفك، ونزّلها بهدوء\n3️⃣ الفراشة العكسية (Reverse Pec Deck): صدرك على المسند، افتح ذراعينك لورا، ورجّعها ببطء\n\n📋 لكل جهاز: 3 مجموعات × 8–12 تكرار، وراحة دقيقة ونص لدقيقتين بين المجموعات.\n\n🏋️ كيف تختار وزنك؟ اختر وزن تقدر ترفعه 8–12 مرة بشكل صحيح، ويبقى معك تكرارين أو ثلاثة قبل ما تعجز. إذا كمّلت 12 تكرار بسهولة في مجموعتين ورا بعض، زِد الوزن شوي (تقريبًا 2–10%).\n\n🎯 ليش ثلاثة أجهزة؟ دراسة سنة 2020 (13 متدربًا) قاست نشاط الكتف: الضغط شغّل الكتف الأمامي أكثر شيء، والرفرفة الجانبية شغّلت الكتف الجانبي بقدر الضغط وأكثر بكثير من تمرين الصدر. ودراسة سنة 2015 (12 متدربًا): الفراشة العكسية شغّلت الكتف الخلفي أكثر من السحب الأرضي والسحب العالي. الدراستان قاستا نشاط العضلة، مو النمو نفسه.\n\n⏱️ ليش دقيقة ونص لدقيقتين؟ مراجعة منهجية سنة 2024 لقت فايدة بسيطة للنمو العضلي لما تكون الراحة أكثر من دقيقة، وما لقت فرق واضح بعد الدقيقة ونص.\n\n🔢 ليش 8–12 تكرار؟ مراجعة منهجية سنة 2021 (28 دراسة، 747 شخصًا): النمو العضلي متقارب مع الأوزان الخفيفة والمتوسطة والثقيلة، والقوة زادت أكثر مع المتوسطة والثقيلة.\n\n📅 المقطع الجاي: الفخذ الأمامي بتقديم مرح.\n\n💬 وش أصعب جهاز أكتاف عليك؟ شاركنا في التعليقات.\n🔖 احفظ المقطع عشان ترجع له في الجيم، وأرسله لصديق يتمرن معك.\n➕ تابع الحساب عشان ما تفوتك ولا عضلة.\n\nالمصادر:\nCampos YAC et al., J Hum Kinet, 2020 (75:5)\nde Azevedo Franke R et al., J Sports Med Phys Fitness, 2015 (55:714)\nLopez P et al., Med Sci Sports Exerc, 2021 (53:1206)\nSinger A et al., Front Sports Act Living, 2024 (6:1429789)\nACSM Position Stand, Med Sci Sports Exerc, 2009\n\nمعلومات عامة للتثقيف، ولا تغني عن استشارة مختص.\n\n#تمرين_أكتاف #تمارين_الأجهزة #بناء_العضلات #جيم #تمارين_للمبتدئين",
+  "first_comment": "💬 وش أصعب جهاز أكتاف عليك؟ شاركنا في التعليقات.",
+  "youtube_description": "تمرين الأكتاف على أجهزة الجيم في ثلاثة أجهزة: ضغط الكتف (Shoulder Press) للكتف الأمامي، والرفرفة الجانبية بالكيبل (Cable Lateral Raise) للكتف الجانبي، والفراشة العكسية (Reverse Pec Deck) للكتف الخلفي. لكل جهاز 3 مجموعات من 8 إلى 12 تكرار، مع راحة دقيقة ونص لدقيقتين، وزِد الوزن شوي لما تكمّل 12 بسهولة.\n\n💬 وش أصعب جهاز أكتاف عليك؟ شاركنا في التعليقات.\n👍 إذا أفادك المقطع اضغط إعجاب، وأرسله لصديق يتمرن معك.\n🔔 اشترك في القناة عشان ما تفوتك ولا عضلة.\n\nالمصادر:\nCampos YAC et al., J Hum Kinet, 2020 (75:5)\nde Azevedo Franke R et al., J Sports Med Phys Fitness, 2015 (55:714)\nLopez P et al., Med Sci Sports Exerc, 2021 (53:1206)\nSinger A et al., Front Sports Act Living, 2024 (6:1429789)\nACSM Position Stand, Med Sci Sports Exerc, 2009\n\nمعلومات عامة للتثقيف، ولا تغني عن استشارة مختص.\n\n#تمرين_أكتاف #تمارين_الأجهزة #جيم",
+  "published": {
+   "published_at": "2026-12-05T18:00:00+03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgkjpvQO-TZ/",
+    "youtube": "https://www.youtube.com/shorts/52VAyTE8Cgc"
+   },
+   "metricool_post_id": {
+    "instagram": 455403130,
+    "youtube": 455403267
+   }
+  }
+ }
 }

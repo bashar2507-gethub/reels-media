@@ -665,7 +665,7 @@
         "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
         "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
       ],
-      "status": "scheduled",
+      "status": "published",
       "category": "muscle",
       "hook_type": "mistake",
       "series": "تمرين العضلة",
@@ -687,7 +687,16 @@
         "instagram": 455403130,
         "youtube": 455403267
       },
-      "video": "reels/r033/r033-video-577b9e7fd1.mp4"
+      "video": "reels/r033/r033-video-577b9e7fd1.mp4",
+      "published_at": "2026-12-05T18:00:00+03:00",
+      "links": {
+        "instagram": "https://www.instagram.com/reel/DgkjpvQO-TZ/",
+        "youtube": "https://www.youtube.com/shorts/52VAyTE8Cgc"
+      },
+      "metricool_post_id": {
+        "instagram": 455403130,
+        "youtube": 455403267
+      }
     },
     {
       "id": "r034",
