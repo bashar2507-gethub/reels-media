@@ -61,6 +61,76 @@
       "hours_after": null,
       "metrics": null,
       "note": "Published 1 Dec 13:10 via Metricool, a day after Instagram; YouTube 24 h snapshot later (analytics lag)."
+    },
+    {
+      "reel": "r031",
+      "network": "instagram",
+      "url": "https://www.instagram.com/reel/DgXMko8RqXr/",
+      "published_at": "2026-11-30T13:32:48+03:00",
+      "taken_at": "2026-12-07T13:15:00+03:00",
+      "hours_after": 167.7,
+      "metrics": {
+        "views": 1539,
+        "reach": 1386,
+        "likes": 41,
+        "comments": 7,
+        "saves": 18,
+        "shares": 6,
+        "avg_watch_s": 13.992,
+        "retention": null,
+        "skip_rate_pct": 39.7
+      },
+      "source": "Metricool getAnalyticsDataByMetrics IGRE02,06,23,11,10,07,12,21,24,27,30",
+      "note": "7-day snapshot"
+    },
+    {
+      "reel": "r040",
+      "network": "instagram",
+      "url": "https://www.instagram.com/reel/DgVHMVPAa8U/",
+      "published_at": "2026-11-29T18:09:51+03:00",
+      "taken_at": "2026-12-07T13:15:00+03:00",
+      "hours_after": 187.1,
+      "metrics": {
+        "views": 1448,
+        "reach": 1277,
+        "likes": 34,
+        "comments": 12,
+        "saves": 11,
+        "shares": 7,
+        "avg_watch_s": 8.983,
+        "retention": null,
+        "skip_rate_pct": 47.9
+      },
+      "source": "Metricool getAnalyticsDataByMetrics IGRE02,06,23,11,10,07,12,21,24,27,30",
+      "note": "current numbers (about 8 days)"
+    },
+    {
+      "reel": "r032",
+      "network": "instagram",
+      "url": "https://www.instagram.com/reel/Dgc2LjqMsIk/",
+      "published_at": "2026-12-02T18:14:43+03:00",
+      "taken_at": "2026-12-07T13:15:00+03:00",
+      "hours_after": 115.0,
+      "metrics": {
+        "views": 10341,
+        "reach": 1276,
+        "likes": 1028,
+        "comments": 4,
+        "saves": 1119,
+        "shares": 772,
+        "avg_watch_s": 17.706,
+        "retention": null,
+        "skip_rate_pct": 20.4
+      },
+      "source": "Metricool getAnalyticsDataByMetrics IGRE02,06,23,11,10,07,12,21,24,27,30",
+      "note": "current numbers (about 4.8 days). Reach 1,276 is below likes and saves, so Metricool's reach figure looks stale or wrong; views are the usable figure. No 24 h snapshot was taken and it cannot be taken retroactively."
+    },
+    {
+      "reel": "r031/r032/r040",
+      "network": "youtube",
+      "taken_at": "2026-12-07T13:15:00+03:00",
+      "metrics": null,
+      "note": "Metricool YTVP (videos published in range) returned no rows for 28 Nov-7 Dec; YTVI is deprecated. YouTube comparison not available."
     }
   ]
 }

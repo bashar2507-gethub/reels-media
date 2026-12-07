@@ -17,3 +17,10 @@ Question: does a Reel published at 13:10 Asia/Riyadh get more views than one pub
   1,458 views, 1,331 reach, 36 likes, 7 comments, 12 saves, 5 shares, 14.0 s average watch, 39.1% skip rate;
   r040 at 24 h (18:09): 1,296 views, 1,148 reach, 29 likes, 1 comment, 11 saves, 6 shares, 9.0 s, 46.4%.
   YouTube r031 went out on 1 Dec 13:10 (https://www.youtube.com/shorts/xlxj5KeBaQ4). One Reel is only a hint.
+
+- Final, 7 Dec (Instagram only; Metricool returned no YouTube rows): r031 at 13:32, 7 days: 1,539 views, 1,386 reach,
+  41 likes, 7 comments, 18 saves, 6 shares, 14.0 s average watch, 39.7% skip. r040 at 18:09, ~8 days: 1,448 views,
+  1,277 reach, 34 likes, 12 comments, 11 saves, 7 shares, 9.0 s, 47.9%. r032 at 18:14, ~4.8 days: 10,341 views,
+  1,028 likes, 4 comments, 1,119 saves, 772 shares, 17.7 s, 20.4% skip (Metricool reach 1,276 looks wrong). r032 at 18:00
+  far outperformed both, so the 13:10 slot showed no clear gain; content (Marah, moving clips) seems to matter more than time.
+  Recommendation: keep 18:00. One Reel per slot is a hint, not proof; the owner decides.
