@@ -716,7 +716,7 @@
         "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
         "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
       ],
-      "status": "queued",
+      "status": "scheduled",
       "category": "muscle",
       "hook_type": "how_many",
       "series": "تمرين العضلة",
@@ -736,7 +736,14 @@
       "narrator": "marah",
       "episode": 4,
       "next_episode": "المقطع الجاي عن الفخذ الخلفي بتقديم بلانكت",
-      "production_note": "Scheduled run 2026-12-08: Marah narrates (Nora S, one take, 595 credits). Magnific stills: Marah on the leg press; the hack squat and leg extension images failed twice (wrong machine, extra leg), so scenes 3 and 4 show her standing beside those machines; no Kling clips. Hook changed to how_many («أرجل قوية؟ ثلاثة أجهزة بس تكفيك!») because the series shows machines only (no squat-vs-machine question)."
+      "production_note": "Scheduled run 2026-12-08: Marah narrates (Nora S, one take, 595 credits). Magnific stills: Marah on the leg press; the hack squat and leg extension images failed twice (wrong machine, extra leg), so scenes 3 and 4 show her standing beside those machines; no Kling clips. Hook changed to how_many («أرجل قوية؟ ثلاثة أجهزة بس تكفيك!») because the series shows machines only (no squat-vs-machine question).",
+      "video": "reels/r034/r034-video-149e529d5d.mp4",
+      "publish_on": "2026-12-08",
+      "scheduled_for": "2026-12-08 18:00 Asia/Riyadh",
+      "metricool_post_ids": {
+        "instagram": 459336945,
+        "youtube": 459336979
+      }
     },
     {
       "id": "r035",
