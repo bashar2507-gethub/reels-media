@@ -10,6 +10,8 @@ media under `reels/`. To produce and publish a Reel, follow `docs/RUNBOOK.md` st
   (`HF_TOKEN`, optionally `ELEVENLABS_API_KEY`) and never appear in code, logs, commits or reports.
 - PAUSED (owner, 2026-12-08, after r034): «وقف النشر لحالك». Unattended publishing is stopped and the scheduled task
   "UXOXU Reels: produce and publish one Reel" is disabled. Publish nothing unless the owner asks for it in chat.
+  From 2026-12-08 the owner requires his review of every rendered Reel before anything is scheduled; the scheduled
+  task's prompt now only produces the Reel and sends it to him for review (still disabled until he turns it on).
 - Publishing (until 2026-12-08): the owner approved unattended publishing of 10 Reels a month on Instagram and
   YouTube Shorts (2026-10-17), at 6 PM Asia/Riyadh from 2026-11-17 (8 PM before; he moved it on 2026-11-15).
   Never create duplicate posts, and report a post as published only after Metricool shows it `PUBLISHED`
