@@ -1,80 +1,80 @@
 {
-  "reels": 14,
+  "reels": 11,
   "overall": {
-    "skip_rate_pct": 59.7,
+    "skip_rate_pct": 59.0,
     "avg_watch_s": 8.4,
-    "watch_pct": 19.5,
-    "views": 373.3,
-    "likes_per_reach_pct": 5.3,
-    "shares_per_reach_pct": 5.9,
-    "saves_per_reach_pct": 0.2,
-    "comments_per_reach_pct": 8.3
+    "watch_pct": 19.9,
+    "views": 437.6,
+    "likes_per_reach_pct": 5.7,
+    "shares_per_reach_pct": 7.1,
+    "saves_per_reach_pct": 0.3,
+    "comments_per_reach_pct": 9.8
   },
   "by": {
     "category": {
       "fat_loss": {
         "n": 6,
-        "skip_rate_pct": 68.0,
+        "skip_rate_pct": 67.9,
         "avg_watch_s": 5.7,
         "watch_pct": 14.0,
-        "views": 358.2,
-        "likes_per_reach_pct": 3.5,
+        "views": 359.0,
+        "likes_per_reach_pct": 3.4,
         "shares_per_reach_pct": 0.0,
         "saves_per_reach_pct": 0.2,
         "comments_per_reach_pct": 8.5
       },
       "muscle": {
-        "n": 8,
-        "skip_rate_pct": 53.5,
-        "avg_watch_s": 10.5,
-        "watch_pct": 23.6,
-        "views": 384.6,
-        "likes_per_reach_pct": 6.7,
-        "shares_per_reach_pct": 10.3,
-        "saves_per_reach_pct": 0.3,
-        "comments_per_reach_pct": 8.2
+        "n": 5,
+        "skip_rate_pct": 48.4,
+        "avg_watch_s": 11.7,
+        "watch_pct": 26.9,
+        "views": 532.0,
+        "likes_per_reach_pct": 8.4,
+        "shares_per_reach_pct": 15.7,
+        "saves_per_reach_pct": 0.5,
+        "comments_per_reach_pct": 11.3
       }
     },
     "hook_type": {
       "how_many": {
         "n": 1,
-        "skip_rate_pct": 49.7,
-        "avg_watch_s": 10.5,
-        "watch_pct": 28.2,
-        "views": 184.0,
-        "likes_per_reach_pct": 3.6,
+        "skip_rate_pct": 50.0,
+        "avg_watch_s": 10.4,
+        "watch_pct": 28.1,
+        "views": 185.0,
+        "likes_per_reach_pct": 3.5,
         "shares_per_reach_pct": 0.0,
         "saves_per_reach_pct": 0.6,
         "comments_per_reach_pct": 10.1
       },
       "number": {
         "n": 1,
-        "skip_rate_pct": 44.0,
-        "avg_watch_s": 13.2,
-        "watch_pct": 20.4,
-        "views": 93.0,
-        "likes_per_reach_pct": 19.7,
+        "skip_rate_pct": 42.9,
+        "avg_watch_s": 12.9,
+        "watch_pct": 19.9,
+        "views": 95.0,
+        "likes_per_reach_pct": 19.4,
         "shares_per_reach_pct": 1.4,
         "saves_per_reach_pct": 1.4,
-        "comments_per_reach_pct": 18.3
+        "comments_per_reach_pct": 18.1
       },
       "situation": {
-        "n": 2,
-        "skip_rate_pct": 54.4,
-        "avg_watch_s": 9.6,
-        "watch_pct": 18.6,
-        "views": 171.5,
-        "likes_per_reach_pct": 3.9,
+        "n": 1,
+        "skip_rate_pct": 50.0,
+        "avg_watch_s": 8.7,
+        "watch_pct": 21.9,
+        "views": 210.0,
+        "likes_per_reach_pct": 3.7,
         "shares_per_reach_pct": 0.0,
         "saves_per_reach_pct": 0.0,
-        "comments_per_reach_pct": 4.8
+        "comments_per_reach_pct": 9.5
       },
       "versus": {
         "n": 2,
-        "skip_rate_pct": 57.1,
-        "avg_watch_s": 10.7,
-        "watch_pct": 23.7,
-        "views": 1122.0,
+        "skip_rate_pct": 57.2,
+        "avg_watch_s": 10.6,
+        "watch_pct": 23.6,
+        "views": 1123.5,
         "likes_per_reach_pct": 3.2,
         "shares_per_reach_pct": 0.3,
         "saves_per_reach_pct": 0.6,
@@ -92,35 +92,35 @@
         "comments_per_reach_pct": 8.9
       },
       "yes_no": {
-        "n": 7,
+        "n": 5,
         "skip_rate_pct": 63.7,
-        "avg_watch_s": 7.1,
-        "watch_pct": 18.5,
-        "views": 318.3,
-        "likes_per_reach_pct": 4.6,
-        "shares_per_reach_pct": 11.5,
+        "avg_watch_s": 7.0,
+        "watch_pct": 18.3,
+        "views": 388.6,
+        "likes_per_reach_pct": 4.9,
+        "shares_per_reach_pct": 15.3,
         "saves_per_reach_pct": 0.0,
-        "comments_per_reach_pct": 7.5
+        "comments_per_reach_pct": 8.7
       }
     },
     "series": {
       "none": {
-        "n": 12,
-        "skip_rate_pct": 61.8,
-        "avg_watch_s": 7.7,
+        "n": 9,
+        "skip_rate_pct": 61.6,
+        "avg_watch_s": 7.4,
         "watch_pct": 17.8,
-        "views": 243.2,
-        "likes_per_reach_pct": 5.7,
-        "shares_per_reach_pct": 6.8,
-        "saves_per_reach_pct": 0.2,
-        "comments_per_reach_pct": 8.9
+        "views": 278.0,
+        "likes_per_reach_pct": 6.3,
+        "shares_per_reach_pct": 8.7,
+        "saves_per_reach_pct": 0.3,
+        "comments_per_reach_pct": 10.8
       },
       "أيهما أفضل؟": {
         "n": 1,
         "skip_rate_pct": 44.7,
         "avg_watch_s": 16.6,
-        "watch_pct": 36.5,
-        "views": 2100.0,
+        "watch_pct": 36.4,
+        "views": 2102.0,
         "likes_per_reach_pct": 2.6,
         "shares_per_reach_pct": 0.6,
         "saves_per_reach_pct": 0.5,
@@ -128,86 +128,75 @@
       },
       "خرافة أم حقيقة؟": {
         "n": 1,
-        "skip_rate_pct": 49.5,
-        "avg_watch_s": 8.9,
-        "watch_pct": 22.2,
-        "views": 207.0,
+        "skip_rate_pct": 50.0,
+        "avg_watch_s": 8.7,
+        "watch_pct": 21.9,
+        "views": 210.0,
         "likes_per_reach_pct": 3.7,
         "shares_per_reach_pct": 0.0,
         "saves_per_reach_pct": 0.0,
-        "comments_per_reach_pct": 9.6
+        "comments_per_reach_pct": 9.5
       }
     },
     "intro": {
       "after_hook": {
         "n": 3,
-        "skip_rate_pct": 46.1,
-        "avg_watch_s": 12.9,
-        "watch_pct": 26.4,
-        "views": 800.0,
-        "likes_per_reach_pct": 8.7,
+        "skip_rate_pct": 45.9,
+        "avg_watch_s": 12.7,
+        "watch_pct": 26.1,
+        "views": 802.3,
+        "likes_per_reach_pct": 8.6,
         "shares_per_reach_pct": 0.7,
         "saves_per_reach_pct": 0.6,
-        "comments_per_reach_pct": 9.5
+        "comments_per_reach_pct": 9.4
       },
       "none": {
-        "n": 6,
-        "skip_rate_pct": 60.5,
-        "avg_watch_s": 8.2,
-        "watch_pct": 20.0,
-        "views": 135.2,
-        "likes_per_reach_pct": 5.4,
-        "shares_per_reach_pct": 13.4,
-        "saves_per_reach_pct": 0.1,
-        "comments_per_reach_pct": 7.6
+        "n": 3,
+        "skip_rate_pct": 59.2,
+        "avg_watch_s": 8.0,
+        "watch_pct": 22.2,
+        "views": 129.0,
+        "likes_per_reach_pct": 7.0,
+        "shares_per_reach_pct": 25.5,
+        "saves_per_reach_pct": 0.2,
+        "comments_per_reach_pct": 12.4
       },
       "start": {
         "n": 5,
-        "skip_rate_pct": 66.9,
+        "skip_rate_pct": 66.8,
         "avg_watch_s": 6.0,
         "watch_pct": 14.8,
-        "views": 403.0,
+        "views": 404.0,
         "likes_per_reach_pct": 3.2,
         "shares_per_reach_pct": 0.0,
         "saves_per_reach_pct": 0.2,
-        "comments_per_reach_pct": 8.5
+        "comments_per_reach_pct": 8.4
       }
     },
     "publish_hour": {
-      "04:00 Riyadh": {
-        "n": 1,
-        "skip_rate_pct": 59.2,
-        "avg_watch_s": 10.3,
-        "watch_pct": 14.9,
-        "views": 136.0,
-        "likes_per_reach_pct": 4.0,
-        "shares_per_reach_pct": 0.0,
-        "saves_per_reach_pct": 0.0,
-        "comments_per_reach_pct": 0.0
-      },
       "18:00 Riyadh": {
         "n": 3,
-        "skip_rate_pct": 46.1,
-        "avg_watch_s": 12.9,
-        "watch_pct": 26.4,
-        "views": 800.0,
-        "likes_per_reach_pct": 8.7,
+        "skip_rate_pct": 45.9,
+        "avg_watch_s": 12.7,
+        "watch_pct": 26.1,
+        "views": 802.3,
+        "likes_per_reach_pct": 8.6,
         "shares_per_reach_pct": 0.7,
         "saves_per_reach_pct": 0.6,
-        "comments_per_reach_pct": 9.5
+        "comments_per_reach_pct": 9.4
       },
       "20:00 Riyadh": {
-        "n": 10,
-        "skip_rate_pct": 63.8,
-        "avg_watch_s": 6.9,
-        "watch_pct": 17.9,
-        "views": 269.0,
-        "likes_per_reach_pct": 4.4,
-        "shares_per_reach_pct": 8.0,
+        "n": 8,
+        "skip_rate_pct": 64.0,
+        "avg_watch_s": 6.8,
+        "watch_pct": 17.6,
+        "views": 300.9,
+        "likes_per_reach_pct": 4.6,
+        "shares_per_reach_pct": 9.6,
         "saves_per_reach_pct": 0.2,
-        "comments_per_reach_pct": 8.8
+        "comments_per_reach_pct": 9.9
       }
     }
   },
-  "generated": "2026-12-05"
+  "generated": "2026-12-08"
 }
