@@ -1,5 +1,8 @@
 # Runbook: produce and publish one Reel, unattended
 
+> PAUSED by the owner on 2026-12-08 («وقف النشر لحالك»). The scheduled run is disabled; a run that starts anyway stops
+> at step 1 and publishes nothing. Only the owner can restart it.
+
 Each scheduled run follows these steps exactly. The owner (Bashar) approved this process on
 2026-10-17: 10 Reels a month, each on Instagram and YouTube Shorts, published directly at
 6 PM Asia/Riyadh (8 PM until 2026-11-14; the owner moved it on 2026-11-15), with no per-clip review. The run starts
