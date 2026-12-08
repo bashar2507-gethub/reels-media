@@ -665,7 +665,7 @@
         "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
         "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
       ],
-      "status": "published",
+      "status": "in_review",
       "category": "muscle",
       "hook_type": "mistake",
       "series": "تمرين العضلة",
@@ -696,7 +696,8 @@
       "metricool_post_id": {
         "instagram": 455403130,
         "youtube": 455403267
-      }
+      },
+      "note_2026_12_08": "First version (5 Dec, automated, static images) deleted by the owner from Instagram and YouTube. Redo with moving clips (reverse fly, lateral raise) and a still shoulder press with arrows (owner's choice, 8 Dec); publish only after his review."
     },
     {
       "id": "r034",

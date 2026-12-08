@@ -32,7 +32,7 @@
      0.0,
      -0.1
     ],
-    "image_file": "images/magnific/blanket_shoulderpress_b.jpg",
+    "image_file": "images/elevenlabs/r033_press_end_b.png",
     "sentences": [
      {
       "say": "أكتاف عريضة؟ لا تكتفي بالضغط بس.",
@@ -52,12 +52,17 @@
      0.0,
      0.0
     ],
-    "image_file": "images/magnific/blanket_shoulderpress_a.jpg",
+    "image_file": "images/elevenlabs/r033_press_start_b.png",
     "sentences": [
      {
       "say": "الأول: جهاز ضغط الكتف، الـ Shoulder Press. ظهرك على المسند، ادفع المقابض لفوق، ونزّلها ببطء."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r033_press_arrows.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 1.0
+    }
    },
    {
     "id": "s3",
@@ -71,12 +76,17 @@
      0.0,
      0.0
     ],
-    "image_file": "images/magnific/blanket_machine_b_gymbg.jpg",
+    "image_file": "images/elevenlabs/r033_lateral_cable_start_b.png",
     "sentences": [
      {
       "say": "الثاني: الرفرفة الجانبية بالكيبل، الـ Cable Lateral Raise. ارفع ذراعك على جنب لين مستوى كتفك، ونزّلها بهدوء."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r033_lateral.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 1.0
+    }
    },
    {
     "id": "s4",
@@ -90,12 +100,17 @@
      0.0,
      0.0
     ],
-    "image_file": "images/magnific/blanket_reversefly_a.jpg",
+    "image_file": "images/elevenlabs/r033_rfly_start_a.png",
     "sentences": [
      {
       "say": "الثالث: الفراشة العكسية، الـ Reverse Pec Deck. صدرك على المسند، افتح ذراعينك لورا، ورجّعها ببطء."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r033_reversefly.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 1.0
+    }
    },
    {
     "id": "s5",
