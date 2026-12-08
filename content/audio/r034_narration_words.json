@@ -1,0 +1,552 @@
+{
+  "voice": "Nora S",
+  "voice_id": "FZeLZd39ejvLgzR2gY0t",
+  "model_id": "eleven_v4",
+  "language_code": "ar",
+  "generation_id": "ruKGXBtY3jSvYIfdXSuh",
+  "timing_source": "ElevenLabs eleven_scribe_v1 transcription",
+  "generated_on": "2026-12-08",
+  "words": [
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.033
+    },
+    {
+      "text": "[energetic]",
+      "type": "word",
+      "start": 0.04,
+      "end": 0.067
+    },
+    {
+      "text": "أرجل",
+      "type": "word",
+      "start": 0.073,
+      "end": 0.32
+    },
+    {
+      "text": "قوية؟",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.96
+    },
+    {
+      "text": "ثلاثة",
+      "type": "word",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "text": "أجهزة",
+      "type": "word",
+      "start": 1.64,
+      "end": 1.84
+    },
+    {
+      "text": "بس",
+      "type": "word",
+      "start": 1.96,
+      "end": 2.08
+    },
+    {
+      "text": "تكفيك!",
+      "type": "word",
+      "start": 2.2,
+      "end": 2.8
+    },
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 2.96,
+      "end": 3.173
+    },
+    {
+      "text": "الأول:",
+      "type": "word",
+      "start": 3.227,
+      "end": 3.56
+    },
+    {
+      "text": "جهاز",
+      "type": "word",
+      "start": 3.68,
+      "end": 3.96
+    },
+    {
+      "text": "الدفع،",
+      "type": "word",
+      "start": 4.0,
+      "end": 4.48
+    },
+    {
+      "text": "الـ",
+      "type": "word",
+      "start": 4.56,
+      "end": 4.64
+    },
+    {
+      "text": "Leg",
+      "type": "word",
+      "start": 4.72,
+      "end": 4.8
+    },
+    {
+      "text": "Press.",
+      "type": "word",
+      "start": 4.88,
+      "end": 5.52
+    },
+    {
+      "text": "ظهرك",
+      "type": "word",
+      "start": 5.6,
+      "end": 5.92
+    },
+    {
+      "text": "على",
+      "type": "word",
+      "start": 6.0,
+      "end": 6.08
+    },
+    {
+      "text": "المسند،",
+      "type": "word",
+      "start": 6.12,
+      "end": 6.6
+    },
+    {
+      "text": "وقدميك",
+      "type": "word",
+      "start": 6.64,
+      "end": 7.12
+    },
+    {
+      "text": "على",
+      "type": "word",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "text": "المنصة،",
+      "type": "word",
+      "start": 7.32,
+      "end": 7.92
+    },
+    {
+      "text": "نزّلها",
+      "type": "word",
+      "start": 8.0,
+      "end": 8.4
+    },
+    {
+      "text": "ببطء",
+      "type": "word",
+      "start": 8.48,
+      "end": 8.88
+    },
+    {
+      "text": "وادفعها",
+      "type": "word",
+      "start": 8.92,
+      "end": 9.36
+    },
+    {
+      "text": "لفوق.",
+      "type": "word",
+      "start": 9.48,
+      "end": 10.08
+    },
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 10.103,
+      "end": 10.194
+    },
+    {
+      "text": "الثاني:",
+      "type": "word",
+      "start": 10.217,
+      "end": 10.72
+    },
+    {
+      "text": "الـ",
+      "type": "word",
+      "start": 10.8,
+      "end": 10.88
+    },
+    {
+      "text": "Hack",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.04
+    },
+    {
+      "text": "Squat.",
+      "type": "word",
+      "start": 11.12,
+      "end": 11.84
+    },
+    {
+      "text": "ظهرك",
+      "type": "word",
+      "start": 11.96,
+      "end": 12.16
+    },
+    {
+      "text": "على",
+      "type": "word",
+      "start": 12.24,
+      "end": 12.32
+    },
+    {
+      "text": "المسند",
+      "type": "word",
+      "start": 12.4,
+      "end": 12.8
+    },
+    {
+      "text": "والمساند",
+      "type": "word",
+      "start": 12.88,
+      "end": 13.44
+    },
+    {
+      "text": "على",
+      "type": "word",
+      "start": 13.52,
+      "end": 13.6
+    },
+    {
+      "text": "كتوفك،",
+      "type": "word",
+      "start": 13.68,
+      "end": 14.32
+    },
+    {
+      "text": "انزل",
+      "type": "word",
+      "start": 14.44,
+      "end": 14.8
+    },
+    {
+      "text": "لين",
+      "type": "word",
+      "start": 14.96,
+      "end": 15.12
+    },
+    {
+      "text": "فخذك",
+      "type": "word",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "text": "يوازي",
+      "type": "word",
+      "start": 15.64,
+      "end": 15.92
+    },
+    {
+      "text": "المنصة،",
+      "type": "word",
+      "start": 15.96,
+      "end": 16.64
+    },
+    {
+      "text": "واطلع.",
+      "type": "word",
+      "start": 16.72,
+      "end": 17.28
+    },
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 17.303,
+      "end": 17.394
+    },
+    {
+      "text": "الثالث:",
+      "type": "word",
+      "start": 17.417,
+      "end": 18.0
+    },
+    {
+      "text": "تمديد",
+      "type": "word",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "text": "الركبة،",
+      "type": "word",
+      "start": 18.4,
+      "end": 18.96
+    },
+    {
+      "text": "الـ",
+      "type": "word",
+      "start": 19.0,
+      "end": 19.04
+    },
+    {
+      "text": "Leg",
+      "type": "word",
+      "start": 19.12,
+      "end": 19.28
+    },
+    {
+      "text": "Extension.",
+      "type": "word",
+      "start": 19.56,
+      "end": 20.16
+    },
+    {
+      "text": "الوسادة",
+      "type": "word",
+      "start": 20.2,
+      "end": 20.64
+    },
+    {
+      "text": "على",
+      "type": "word",
+      "start": 20.72,
+      "end": 20.8
+    },
+    {
+      "text": "مقدمة",
+      "type": "word",
+      "start": 20.88,
+      "end": 21.36
+    },
+    {
+      "text": "ساقك،",
+      "type": "word",
+      "start": 21.4,
+      "end": 22.0
+    },
+    {
+      "text": "مدّ",
+      "type": "word",
+      "start": 22.08,
+      "end": 22.2
+    },
+    {
+      "text": "ركبتك",
+      "type": "word",
+      "start": 22.24,
+      "end": 22.64
+    },
+    {
+      "text": "لقدّام،",
+      "type": "word",
+      "start": 22.68,
+      "end": 23.28
+    },
+    {
+      "text": "ونزّلها",
+      "type": "word",
+      "start": 23.4,
+      "end": 23.84
+    },
+    {
+      "text": "بهدوء.",
+      "type": "word",
+      "start": 23.88,
+      "end": 24.48
+    },
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 24.56,
+      "end": 24.667
+    },
+    {
+      "text": "لكل",
+      "type": "word",
+      "start": 24.693,
+      "end": 24.88
+    },
+    {
+      "text": "جهاز",
+      "type": "word",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "text": "ثلاث",
+      "type": "word",
+      "start": 25.36,
+      "end": 25.6
+    },
+    {
+      "text": "مجموعات،",
+      "type": "word",
+      "start": 25.68,
+      "end": 26.32
+    },
+    {
+      "text": "من",
+      "type": "word",
+      "start": 26.36,
+      "end": 26.4
+    },
+    {
+      "text": "ثمانية",
+      "type": "word",
+      "start": 26.48,
+      "end": 26.8
+    },
+    {
+      "text": "لاثنعش",
+      "type": "word",
+      "start": 26.88,
+      "end": 27.28
+    },
+    {
+      "text": "تكرار،",
+      "type": "word",
+      "start": 27.36,
+      "end": 27.84
+    },
+    {
+      "text": "وراحة",
+      "type": "word",
+      "start": 27.92,
+      "end": 28.24
+    },
+    {
+      "text": "دقيقة",
+      "type": "word",
+      "start": 28.28,
+      "end": 28.64
+    },
+    {
+      "text": "ونص",
+      "type": "word",
+      "start": 28.72,
+      "end": 28.88
+    },
+    {
+      "text": "لدقيقتين",
+      "type": "word",
+      "start": 29.0,
+      "end": 29.52
+    },
+    {
+      "text": "بينها.",
+      "type": "word",
+      "start": 29.64,
+      "end": 30.16
+    },
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 30.171,
+      "end": 30.217
+    },
+    {
+      "text": "زِد",
+      "type": "word",
+      "start": 30.229,
+      "end": 30.32
+    },
+    {
+      "text": "الوزن",
+      "type": "word",
+      "start": 30.4,
+      "end": 30.72
+    },
+    {
+      "text": "إذا",
+      "type": "word",
+      "start": 30.8,
+      "end": 30.96
+    },
+    {
+      "text": "كمّلت",
+      "type": "word",
+      "start": 31.04,
+      "end": 31.28
+    },
+    {
+      "text": "الاثنعش",
+      "type": "word",
+      "start": 31.36,
+      "end": 31.76
+    },
+    {
+      "text": "بسهولة،",
+      "type": "word",
+      "start": 31.88,
+      "end": 32.4
+    },
+    {
+      "text": "ولتفاصيل",
+      "type": "word",
+      "start": 32.48,
+      "end": 32.96
+    },
+    {
+      "text": "الوزن",
+      "type": "word",
+      "start": 33.04,
+      "end": 33.36
+    },
+    {
+      "text": "والراحة",
+      "type": "word",
+      "start": 33.44,
+      "end": 33.84
+    },
+    {
+      "text": "شوف",
+      "type": "word",
+      "start": 33.92,
+      "end": 34.08
+    },
+    {
+      "text": "الكابشن.",
+      "type": "word",
+      "start": 34.16,
+      "end": 34.88
+    },
+    {
+      "text": "[quickly]",
+      "type": "word",
+      "start": 34.903,
+      "end": 34.994
+    },
+    {
+      "text": "احفظه",
+      "type": "word",
+      "start": 35.017,
+      "end": 35.28
+    },
+    {
+      "text": "عندك،",
+      "type": "word",
+      "start": 35.32,
+      "end": 35.76
+    },
+    {
+      "text": "وتابعنا",
+      "type": "word",
+      "start": 35.8,
+      "end": 36.24
+    },
+    {
+      "text": "للتمرين",
+      "type": "word",
+      "start": 36.32,
+      "end": 36.72
+    },
+    {
+      "text": "الجاي.",
+      "type": "word",
+      "start": 36.8,
+      "end": 37.44
+    }
+  ],
+  "audio": "r034_narration.mp3"
+}
