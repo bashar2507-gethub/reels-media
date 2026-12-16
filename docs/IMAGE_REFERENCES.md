@@ -14,3 +14,9 @@ Text-only prompts drew wrong machines and poses (r033). Method that worked:
    If a start frame fails, use the good frame with movement arrows drawn on it.
 5. Check every result by eye before use: machine, pose, number of arms and hands, the right side of the body shown.
 6. Magnific's CDN is blocked from the workspace: fetch results through the Fetch Audio workflow (`audio_queue/`).
+
+Update (same day, owner's check): the machine itself must match too. Best result so far: ONE reference only, the real
+photo, with the prompt "Turn this gym photo into a cartoon illustration... keep the same machine, seat and chest pad,
+handles and machine arms in the same positions, the same camera angle and body pose; change only the man (Blanket's
+look described in words) and the colors". Start from photo 0, end from photo 1: both come out as the same scene
+(r033_rfly2_start / r033_rfly2_end). Always make both frames: before the movement and after it.
