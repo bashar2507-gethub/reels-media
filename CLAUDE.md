@@ -53,7 +53,7 @@ media under `reels/`. To produce and publish a Reel, follow `docs/RUNBOOK.md` st
   20 images a day. Hugging Face image credits ran out on 2026-11-26 (402 Payment Required).
 - Metricool brand `7461887`, timezone Asia/Riyadh. Instagram @blanket_fitness, YouTube channel
   "Blanket_Fitness" (@Blanket_Fitness); renamed by the owner on 2026-11-21 (before: @uuxuuoouuxuu, "The equalizer"
-  @bashar2507). TikTok is posted by the owner in the app, not through Metricool. Free plan: 20 published posts a month, one per network.
+  @bashar2507). TikTok @theblanket.fit ("The Blanket | بلانكت") is connected to vidIQ (owner, 2026-12-16; platformAccountId `_000G5FERSM8X6r7q4W6mjtDDonukcKDl_tb`); post there through vidIQ only after the owner approves each draft, not through Metricool. Free plan: 20 published posts a month, one per network.
 - Media links: `https://cdn.jsdelivr.net/gh/bashar2507-gethub/reels-media@<commit>/reels/<id>/<file>`.
 - Rendering runs in GitHub Actions ("Render Reel", on pushes to `queue/*.json`); the workspace
   cannot download ElevenLabs files, so the job downloads the narration from its signed link.
