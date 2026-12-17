@@ -1,0 +1,208 @@
+{
+  "reel_id": "r036",
+  "status": "QUEUED",
+  "evidence_status": "REVIEWED",
+  "evidence": "content/evidence/r036.json",
+  "language": "ar",
+  "cover_at_seconds": 1.2,
+  "character": "Marah",
+  "narrator": "marah",
+  "intro_position": "after_hook",
+  "intro_transition": "flash",
+  "hook_type": "versus",
+  "template": "C",
+  "series_label": "تمرين العضلة · 5",
+  "target_s": [
+    40,
+    62
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual": "r036-s1",
+      "fallback": "scale",
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "pan": [
+        0.0,
+        -0.1
+      ],
+      "image_file": "images/gemini/r036_hipthrust_end.jpg",
+      "sentences": [
+        {
+          "say": "هيب ثرست ولا سكوات، أيهم أفضل لـ Glutes؟",
+          "show": "هيب ثرست ولا سكوات، أيهم أفضل للچلوتس؟",
+          "style": "title"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "visual": "r036-s2",
+      "fallback": "scale",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "image_file": "images/magnific/marah_point_gym.jpg",
+      "sentences": [
+        {
+          "say": "الاثنين يكبّرونها تقريبًا بنفس القدر، بس السكوات يكبّر الفخذ أكثر. فإذا هدفك الـ Glutes، هذي ثلاثة تمارين.",
+          "show": "الاثنين يكبّرونها تقريبًا بنفس القدر، بس السكوات يكبّر الفخذ أكثر. فإذا هدفك الچلوتس، هذي ثلاثة تمارين."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "visual": "r036-s3",
+      "fallback": "flow",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "image_file": "images/gemini/r036_hipthrust_start.jpg",
+      "sentences": [
+        {
+          "say": "الأول: الهيب ثرست بالبار. أعلى ظهرك على البنش والبار على حوضك، ارفع حوضك لين يصير جسمك خط مستقيم، وانزل ببطء."
+        }
+      ],
+      "video_file": "assets/clips/r036_hipthrust_kling.mp4",
+      "video_play": {
+        "speed": 1.0,
+        "back_speed": 1.0
+      }
+    },
+    {
+      "id": "s4",
+      "visual": "r036-s4",
+      "fallback": "flow",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "image_file": "images/gemini/r036_abduct_start.jpg",
+      "sentences": [
+        {
+          "say": "الثاني: جهاز فتح الأرجل، الـ Hip Abduction. ظهرك على المسند، افتح ركبتينك على الجنب، ورجّعها بهدوء."
+        }
+      ],
+      "video_file": "assets/clips/r036_abduct_kling.mp4",
+      "video_play": {
+        "speed": 1.0,
+        "back_speed": 1.0
+      }
+    },
+    {
+      "id": "s5",
+      "visual": "r036-s5",
+      "fallback": "flow",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "image_file": "images/gemini/r036_kickback_start.jpg",
+      "sentences": [
+        {
+          "say": "الثالث: الكيك باك بالكيبل. الحزام على كاحلك، ادفع رِجْلك لورا لين تحس الـ Glutes انشدّت، ووقّف قبل ما يتقوّس ظهرك.",
+          "show": "الثالث: الكيك باك بالكيبل. الحزام على كاحلك، ادفع رِجْلك لورا لين تحس الچلوتس انشدّت، ووقّف قبل ما يتقوّس ظهرك."
+        }
+      ],
+      "video_file": "assets/clips/r036_kickback_kling.mp4",
+      "video_play": {
+        "speed": 1.0,
+        "back_speed": 1.0
+      }
+    },
+    {
+      "id": "s6",
+      "visual": "r036-s6",
+      "fallback": "dumbbell",
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "pan": [
+        0.1,
+        0.0
+      ],
+      "image_file": "images/r031-char/s5_duo_low.jpg",
+      "sentences": [
+        {
+          "say": "لكل تمرين ثلاث مجموعات، من ثمانية لاثنعش تكرار،",
+          "overlay": {
+            "big": "3 × 8–12",
+            "small": "مجموعات × تكرارات لكل تمرين",
+            "from": "ثلاث",
+            "y": 330
+          }
+        },
+        {
+          "say": "وراحة دقيقة ونص لدقيقتين بينها.",
+          "overlay": {
+            "big": "1:30–2:00",
+            "small": "دقيقة راحة بين المجموعات",
+            "from": "دقيقة",
+            "y": 330
+          }
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "visual": "r036-s7",
+      "fallback": "scale",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "image_file": "images/gemini/r036_hipthrust_end.jpg",
+      "sentences": [
+        {
+          "say": "زِد الوزن إذا كمّلت الاثنعش بسهولة، ولتفاصيل الوزن والراحة شوف الكابشن."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "visual": "r036-s8",
+      "fallback": "bookmark",
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        -0.1
+      ],
+      "image_file": "images/magnific/marah_cheeks_b_gymbg.jpg",
+      "sentences": [
+        {
+          "say": "احفظه عندك، وتابعنا للتمرين الجاي."
+        }
+      ]
+    }
+  ],
+  "intro": "marah"
+}

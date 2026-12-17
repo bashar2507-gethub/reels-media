@@ -1,0 +1,62 @@
+{
+ "reel_id": "r036",
+ "reviewed_on": "2026-12-17",
+ "method": "Plotkin 2023 abstract read on PubMed (PMID 37877099, PMC10593473); a correction was published in Oct 2026 (PMID 43017308), not read, so only the abstract's main result is used and hedged. ACSM 2009, Singer 2024 and Lopez 2021 as verified for r031-r034. Owner policy from r031: the video names each exercise and how to do it, then sets, reps, rest and progression; studies only in the caption. Kickback range: a cue (stop before the lower back arches), not a study claim.",
+ "claims": [
+  {
+   "claim_id": "r036-c1",
+   "claim": "Over 9 weeks, hip thrust training and back squat training gave similar glute growth in untrained young adults; the squat grew the front thigh and inner thigh muscles more.",
+   "source_title": "Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift",
+   "authors": "Plotkin DL, Rodas MA, Vigotsky AD, ... Contreras BM, Roberts MD",
+   "year": 2023,
+   "journal": "Front Physiol 14:1279170",
+   "DOI_or_URL": "https://doi.org/10.3389/fphys.2023.1279170 | PMID 37877099 | PMC10593473",
+   "study_type": "Randomized trial, 34 untrained college-aged adults (HT n=18, SQ n=16), 9 weeks, set-volume equated, MRI",
+   "finding": "Gluteus mCSA increases similar across groups (estimates modestly favored HT with appreciable variance). Quadriceps and adductor growth greater with SQ. Gluteus medius+minimus showed little to no growth in either group. Correction published 2026 (PMID 43017308)."
+  },
+  {
+   "claim_id": "r031-c2",
+   "claim": "Beginners: 3 sets of 8-12 repetitions; increase the load by about 2-10% when the top of the range is exceeded.",
+   "source_title": "Progression models in resistance training for healthy adults",
+   "authors": "American College of Sports Medicine",
+   "year": 2009,
+   "journal": "Med Sci Sports Exerc 41(3):687-708",
+   "DOI_or_URL": "PMID 19204579",
+   "study_type": "Position stand",
+   "finding": "Novice: 1-3 sets of 8-12 repetitions; 2-10% load increase when 1-2 reps over the target can be done on two consecutive sessions."
+  },
+  {
+   "claim_id": "r031-c3",
+   "claim": "Rest about 90-120 s between sets: rest longer than 60 s gave a small hypertrophy benefit, with no clear difference beyond about 90 s.",
+   "source_title": "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy",
+   "authors": "Singer A, Wolf M, Generoso L, et al., Schoenfeld BJ",
+   "year": 2024,
+   "journal": "Front Sports Act Living 6:1429789",
+   "DOI_or_URL": "https://doi.org/10.3389/fspor.2024.1429789 | PMID 39205815",
+   "study_type": "Systematic review with Bayesian meta-analysis",
+   "finding": "Small hypertrophic benefit for inter-set rest >60 s; no appreciable difference beyond 90 s (abstract read on frontiersin.org)."
+  },
+  {
+   "claim_id": "r031-c4",
+   "claim": "Pick a load that leaves about 2-3 repetitions in reserve (practical guidance, caption only).",
+   "source_title": "Application of the Repetitions in Reserve-Based Rating of Perceived Exertion Scale for Resistance Training",
+   "authors": "Helms ER, Cronin J, Storey A, Zourdos MC",
+   "year": 2016,
+   "journal": "Strength Cond J 38(4):42-49",
+   "DOI_or_URL": "doi:10.1519/SSC.0000000000000218",
+   "study_type": "Practical review",
+   "finding": "RIR-based scale for choosing and adjusting load."
+  },
+  {
+   "claim_id": "r031-c5",
+   "claim": "Muscle growth was similar across low, moderate and high loads; strength rose more with moderate and high loads, so 8-12 reps is a practical middle (caption only).",
+   "source_title": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis",
+   "authors": "Lopez P, Radaelli R, Taaffe DR, Newton RU, Galvão DA, Trajano GS, Teodoro JL, Kraemer WJ, Häkkinen K, Pinto RS",
+   "year": 2021,
+   "journal": "Med Sci Sports Exerc 53(6):1206-1216",
+   "DOI_or_URL": "doi:10.1249/MSS.0000000000002585 | PMID 33433148 | https://pmc.ncbi.nlm.nih.gov/articles/pmc8126497",
+   "study_type": "Systematic review and network meta-analysis: 28 studies, 747 healthy adults",
+   "finding": "No differences in hypertrophy between loads (low >15RM, moderate 9-15RM, high <=8RM); strength gains superior for high and moderate vs low load."
+  }
+ ]
+}
