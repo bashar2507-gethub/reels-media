@@ -792,7 +792,7 @@
         "lying leg curl",
         "45-degree back extension"
       ],
-      "characters": "Blanket on the Romanian deadlift (move_deadlift.png); Marah on the seated leg curl",
+      "characters": "Marah on the seated leg curl; Blanket on the lying leg curl and the 45-degree back extension (images from real photo references via Gemini, docs/IMAGE_REFERENCES.md)",
       "idea_from": "owner, 2026-11-22: one Reel per muscle on how to train it in the gym (machines, sets, starting weight), shown by Blanket and Marah",
       "affiliate": {
         "product": "Lifting straps (the owner's link)",
@@ -801,13 +801,13 @@
       },
       "narrator": "blanket",
       "episode": 5,
-      "next_episode": "المقطع الجاي عن المؤخرة بتقديم مرح"
+      "next_episode": "المقطع الجاي عن الچلوتس (Glutes) بتقديم مرح"
     },
     {
       "id": "r036",
       "subject": "How to train the glutes in the gym",
       "muscle": "glutes",
-      "hook_idea": "هيب ثرست ولا سكوات للمؤخرة؟",
+      "hook_idea": "هيب ثرست ولا سكوات للچلوتس (Glutes)؟",
       "claims": [
         "Over 9 weeks, the hip thrust and the squat gave similar glute growth; the hip thrust trains the glutes directly and is done here on the hip thrust machine",
         "A practical start for beginners is 8-12 repetitions per set with a load that leaves about 2-3 repetitions in reserve; when the top of the range is passed, the load goes up a little (ACSM: about 2-10%)",
@@ -839,7 +839,8 @@
       },
       "narrator": "marah",
       "episode": 6,
-      "next_episode": "المقطع الجاي عن البايسبس بتقديم بلانكت"
+      "next_episode": "المقطع الجاي عن البايسبس بتقديم بلانكت",
+      "name_rule": "Owner, 2026-12-17: call the muscle «الچلوتس» in captions and on screen, never «المؤخرة»; in every voice text write it in English, \"Glutes\", so the voice says it in English."
     },
     {
       "id": "r037",

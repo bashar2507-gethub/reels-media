@@ -38,7 +38,8 @@ media under `reels/`. To produce and publish a Reel, follow `docs/RUNBOOK.md` st
   script sets `"outro": false`; the narration's own last line stays short («احفظه عندك، وتابعنا للتمرين الجاي.»).
 - Pronunciation (owner, 2026-11-29; list kept by the owner): words the voices misread are diacritised or replaced in
   every voice text. Written with diacritics: «مَرَحْ», «قَاعِدَتِي», «تَسْتَخْدِم», «يَقِلّ», «زِد», «قِف», «وامشِ»; Blanket's
-  name is written in English («Blanket») so it is said «بلانكت». Replaced, never used: «العدّة» (read as equipment, العِدّة)
+  name is written in English («Blanket») so it is said «بلانكت». The glutes are «الچلوتس» in captions and on screen and "Glutes" (in English) in voice
+  texts, never «المؤخرة» (owner, 2026-12-17). Replaced, never used: «العدّة» (read as equipment, العِدّة)
   → «الحركة» or «التكرار»; «الرجل» for the leg (read as man, الرَّجُل) → «الأرجل» (s003). Avoid any other word the voice
   could read two ways; pick the unambiguous word or add diacritics. Check every voice text first:
   `python scripts/check_pronunciation.py content/<id>.json` (APPROVED_STEPS §15, RUNBOOK step 5.0).
