@@ -800,8 +800,8 @@
         "caption_line": "🔗 أحزمة المعصم: تخفف الحمل عن قبضتك في تمارين السحب. الرابط في البايو."
       },
       "narrator": "blanket",
-      "episode": 5,
-      "next_episode": "المقطع الجاي عن الچلوتس (Glutes) بتقديم مرح"
+      "episode": 6,
+      "next_episode": "المقطع الجاي عن البايسبس بتقديم Blanket"
     },
     {
       "id": "r036",
@@ -826,11 +826,11 @@
       "series": "تمرين العضلة",
       "template": "C",
       "exercises": [
-        "hip thrust machine",
+        "barbell hip thrust",
         "hip abduction machine",
-        "glute kickback machine or cable kickback"
+        "one-leg cable kickback"
       ],
-      "characters": "Marah leads and narrates (move_glute_bridge.png, move_squat.png); Blanket appears beside her",
+      "characters": "Marah does all three exercises (images from real photo references via Gemini, side views only, family-friendly); Blanket appears beside her",
       "idea_from": "owner, 2026-11-22: one Reel per muscle on how to train it in the gym (machines, sets, starting weight), shown by Blanket and Marah",
       "affiliate": {
         "product": "Resistance bands (the owner's link)",
@@ -838,9 +838,10 @@
         "caption_line": "🔗 أشرطة المقاومة: للإحماء أو للتمرين في البيت. الرابط في البايو."
       },
       "narrator": "marah",
-      "episode": 6,
-      "next_episode": "المقطع الجاي عن البايسبس بتقديم بلانكت",
-      "name_rule": "Owner, 2026-12-17: call the muscle «الچلوتس» in captions and on screen, never «المؤخرة»; in every voice text write it in English, \"Glutes\", so the voice says it in English."
+      "episode": 5,
+      "next_episode": "المقطع الجاي عن الفخذ الخلفي بتقديم Blanket",
+      "name_rule": "Owner, 2026-12-17: call the muscle «الچلوتس» in captions and on screen, never «المؤخرة»; in every voice text write it in English, \"Glutes\", so the voice says it in English.",
+      "order_note": "Owner, 2026-12-17: the glutes Reel goes before the hamstrings Reel."
     },
     {
       "id": "r037",
