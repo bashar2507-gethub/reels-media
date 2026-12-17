@@ -848,7 +848,14 @@
     "seconds": 48.2,
     "credits": 379
    },
-   "clips_flow": "DSd9hTZTRbbDKubhL4YH"
+   "clips_flow": "DSd9hTZTRbbDKubhL4YH",
+   "clips": {
+    "model": "kling-2.5-turbo",
+    "credits_each": 1060.5,
+    "hipthrust": "ok",
+    "abduct": "ok",
+    "kickback": "rejected: knee lifts forward then bends, does not reach the end frame"
+   }
   },
   {
    "id": "r037",
