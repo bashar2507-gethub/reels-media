@@ -52,7 +52,7 @@
      0.0,
      0.0
     ],
-    "image_file": "images/magnific/marah_point_gym.jpg",
+    "image_file": "images/magnific/marah_point_fix_d.jpg",
     "sentences": [
      {
       "say": "الاثنين يكبّرونها تقريبًا بنفس القدر، بس السكوات يكبّر الفخذ أكثر. فإذا هدفك الـ Glutes، هذي ثلاثة تمارين.",
@@ -240,5 +240,5 @@
   "timing_source": "ElevenLabs eleven_scribe_v1 transcription",
   "generated_on": "2026-12-17"
  },
- "rerender_requested": "2026-12-17T20:46:37.679650+00:00"
+ "rerender_requested": "2026-12-17T22:38:11.643515+00:00"
 }
