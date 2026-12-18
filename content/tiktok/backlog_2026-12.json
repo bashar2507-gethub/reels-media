@@ -11,128 +11,149 @@
    "vidiq_postId": "005cc7ea-dd75-451e-af11-e7533c4411d6",
    "at": "2026-12-18T16:08:00+03:00 (now)",
    "video": "reels/r002/r002-video-c81a0151f2.mp4",
-   "status": "completed",
+   "status": "deleted by owner 2026-12-18 (no character)",
    "url": "https://www.tiktok.com/@theblanket.fit/video/7720631346078469382"
   },
   {
    "reel": "r007",
    "vidiq_postId": "fbe2de12-2791-4501-b2fe-2e0196efb9d2",
-   "at": "2026-12-18T18:00:00+03:00",
-   "video": "reels/r007/r007-video-2aaec3b97f.mp4"
+   "at": null,
+   "video": "reels/r007/r007-video-2aaec3b97f.mp4",
+   "status": "cancelled (no Blanket/Marah; owner 2026-12-18)"
   },
   {
    "reel": "r003",
    "vidiq_postId": "4d33035a-32ac-4578-8c9a-a5e41ca960ce",
-   "at": "2026-12-18T21:00:00+03:00",
-   "video": "reels/r003/r003-video-1d65508d75.mp4"
+   "at": null,
+   "video": "reels/r003/r003-video-1d65508d75.mp4",
+   "status": "cancelled (no Blanket/Marah; owner 2026-12-18)"
   },
   {
    "reel": "r004",
    "vidiq_postId": "eb6dd48b-bbe5-4f9f-b9f1-39d475410d41",
-   "at": "2026-12-19T13:00:00+03:00",
-   "video": "reels/r004/r004-video-828ff63aa3.mp4"
+   "at": null,
+   "video": "reels/r004/r004-video-828ff63aa3.mp4",
+   "status": "cancelled (no Blanket/Marah; owner 2026-12-18)"
   },
   {
    "reel": "r001",
    "vidiq_postId": "ceb2c223-34ff-447d-83d0-cf3bc1fb3e8f",
-   "at": "2026-12-19T18:00:00+03:00",
-   "video": "reels/r001/r001-video-0ec769d4ef.mp4"
+   "at": null,
+   "video": "reels/r001/r001-video-0ec769d4ef.mp4",
+   "status": "cancelled (no Blanket/Marah; owner 2026-12-18)"
   },
   {
    "reel": "r005",
    "vidiq_postId": "96d8ff63-8e62-498c-9857-0fd0414e6255",
-   "at": "2026-12-19T21:00:00+03:00",
-   "video": "reels/r005/r005-video-ab7dbb43f3.mp4"
+   "at": "2026-12-18T18:00:00+03:00",
+   "video": "reels/r005/r005-video-ab7dbb43f3.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r006",
    "vidiq_postId": "a08ffb6f-590f-458e-949c-4549e2b3bad6",
-   "at": "2026-12-20T13:00:00+03:00",
-   "video": "reels/r006/r006-video-d6ac254c4f.mp4"
+   "at": "2026-12-18T21:00:00+03:00",
+   "video": "reels/r006/r006-video-d6ac254c4f.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r008",
    "vidiq_postId": "7db89718-8647-4082-8a44-a10a86809721",
-   "at": "2026-12-20T18:00:00+03:00",
-   "video": "reels/r008/r008-video-120d840859.mp4"
+   "at": "2026-12-19T13:00:00+03:00",
+   "video": "reels/r008/r008-video-120d840859.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r009",
    "vidiq_postId": "7d7b4b51-76d2-43f4-8b57-6999ae1563c1",
-   "at": "2026-12-20T21:00:00+03:00",
-   "video": "reels/r009/r009-video-e581e82513.mp4"
+   "at": "2026-12-19T18:00:00+03:00",
+   "video": "reels/r009/r009-video-e581e82513.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r010",
    "vidiq_postId": "00b4e902-e901-43d4-b896-e1d10c3f54bc",
-   "at": "2026-12-21T13:00:00+03:00",
-   "video": "reels/r010/r010-video-9fac2be80a.mp4"
+   "at": "2026-12-19T21:00:00+03:00",
+   "video": "reels/r010/r010-video-9fac2be80a.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r011",
    "vidiq_postId": "c0251593-74ea-47bf-9ad5-b808c6d34464",
-   "at": "2026-12-21T18:00:00+03:00",
-   "video": "reels/r011/r011-video-c6b3f7937f.mp4"
+   "at": "2026-12-20T13:00:00+03:00",
+   "video": "reels/r011/r011-video-c6b3f7937f.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r012",
    "vidiq_postId": "a1e02e5e-fe3a-410b-83fc-cdd710af8431",
-   "at": "2026-12-21T21:00:00+03:00",
-   "video": "reels/r012/r012-video-0192c28410.mp4"
+   "at": "2026-12-20T18:00:00+03:00",
+   "video": "reels/r012/r012-video-0192c28410.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r014",
    "vidiq_postId": "5208dea6-eb79-4f5b-9d27-f6c76682db45",
-   "at": "2026-12-22T13:00:00+03:00",
-   "video": "reels/r014/r014-video-3f725c4e8f.mp4"
+   "at": "2026-12-20T21:00:00+03:00",
+   "video": "reels/r014/r014-video-3f725c4e8f.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r030",
    "vidiq_postId": "5e812ffc-602f-4d1a-b1bb-94f984e0b64c",
-   "at": "2026-12-22T18:00:00+03:00",
-   "video": "reels/r030/r030-video-36978da55e.mp4"
+   "at": "2026-12-21T13:00:00+03:00",
+   "video": "reels/r030/r030-video-36978da55e.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r027",
    "vidiq_postId": "0112e06a-342f-455b-96db-3c13381741a1",
-   "at": "2026-12-22T21:00:00+03:00",
-   "video": "reels/r027/r027-video-3138ef4b7c.mp4"
+   "at": "2026-12-21T18:00:00+03:00",
+   "video": "reels/r027/r027-video-3138ef4b7c.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r040",
    "vidiq_postId": "ece6dff7-19b3-4cfd-855c-6a954f9a20d3",
-   "at": "2026-12-23T13:00:00+03:00",
-   "video": "reels/r040/r040-video-e37b353a02.mp4"
+   "at": "2026-12-21T21:00:00+03:00",
+   "video": "reels/r040/r040-video-e37b353a02.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r031",
    "vidiq_postId": "6029886f-3597-4266-8684-4226adf501b7",
-   "at": "2026-12-23T18:00:00+03:00",
-   "video": "reels/r031/r031-video-333d265ed0.mp4"
+   "at": "2026-12-22T13:00:00+03:00",
+   "video": "reels/r031/r031-video-333d265ed0.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r032",
    "vidiq_postId": "6f1c37ce-ac68-4580-b23b-136ccd6ced81",
-   "at": "2026-12-23T21:00:00+03:00",
-   "video": "reels/r032/r032-video-d12bc38fe5.mp4"
+   "at": "2026-12-22T18:00:00+03:00",
+   "video": "reels/r032/r032-video-d12bc38fe5.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r034",
    "vidiq_postId": "6dc7c487-19f8-44a2-b30c-1e83b087f850",
-   "at": "2026-12-24T13:00:00+03:00",
-   "video": "reels/r034/r034-video-149e529d5d.mp4"
+   "at": "2026-12-22T21:00:00+03:00",
+   "video": "reels/r034/r034-video-149e529d5d.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r033",
    "vidiq_postId": "fb5d044c-b2e0-4106-a5bb-53ee354a63e8",
-   "at": "2026-12-24T18:00:00+03:00",
-   "video": "reels/r033/r033-video-b5b304a3e8.mp4"
+   "at": "2026-12-23T13:00:00+03:00",
+   "video": "reels/r033/r033-video-b5b304a3e8.mp4",
+   "status": "scheduled"
   },
   {
    "reel": "r036",
    "vidiq_postId": "48e65233-ced8-4e46-ad00-d5495cc62180",
-   "at": "2026-12-24T21:00:00+03:00",
-   "video": "reels/r036/r036-video-290381d705.mp4"
+   "at": "2026-12-23T18:00:00+03:00",
+   "video": "reels/r036/r036-video-290381d705.mp4",
+   "status": "scheduled"
   }
- ]
+ ],
+ "rule": "Owner 2026-12-18: on TikTok only Reels with Blanket or Marah."
 }
