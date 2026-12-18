@@ -820,7 +820,7 @@
     "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
     "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
    ],
-   "status": "rendered",
+   "status": "scheduled",
    "category": "muscle",
    "hook_type": "versus",
    "series": "تمرين العضلة",
@@ -856,7 +856,15 @@
     "abduct": "ok",
     "kickback": "rejected (Kling); replaced by free animation assets/clips/r036_kickback_anim.mp4 (rigid leg rotation from the Gemini frames, /home/claude/work/kb/make.py)"
    },
-   "awaiting_owner_review": true
+   "scheduled": {
+    "at": "2026-12-18T18:00:00+03:00",
+    "approved_by_owner": "2026-12-18 16:01 in chat",
+    "metricool": {
+     "instagram": 474443888,
+     "youtube": 474443986
+    },
+    "video": "reels/r036/r036-video-290381d705.mp4"
+   }
   },
   {
    "id": "r037",
