@@ -16,6 +16,8 @@ media under `reels/`. To produce and publish a Reel, follow `docs/RUNBOOK.md` st
   YouTube Shorts (2026-10-17), at 6 PM Asia/Riyadh from 2026-11-17 (8 PM before; he moved it on 2026-11-15).
   Never create duplicate posts, and report a post as published only after Metricool shows it `PUBLISHED`
   with a public link. Never delete or archive a published post; the owner does that himself.
+- Series «تمرين العضلة» (owner, 2026-12-23): every exercise is on a gym machine. No barbell or bench version when a
+  machine exists (r036 used a barbell hip thrust, the owner noted it); check each exercise is a machine before proposing.
 - Every health claim needs a verified source in `content/evidence/<id>.json`. No exaggerated
   claims or guaranteed results; hedge limited evidence.
 - Only media we have rights to: Cairo fonts (OFL), FLUX.1-schnell images (Apache-2.0), procedural
