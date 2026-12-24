@@ -850,8 +850,16 @@
     "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
     "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
    ],
-   "status": "scheduled",
-   "scheduled": {"at": "2026-12-24T18:00:00+03:00", "approved_by_owner": "2026-12-24 17:17 in chat", "metricool": {"instagram": 484278759, "youtube": 484278981}, "video": "reels/r037/r037-video-adeb84d850.mp4"},
+   "status": "published",
+   "scheduled": {
+    "at": "2026-12-24T18:00:00+03:00",
+    "approved_by_owner": "2026-12-24 17:17 in chat",
+    "metricool": {
+     "instagram": 484278759,
+     "youtube": 484278981
+    },
+    "video": "reels/r037/r037-video-adeb84d850.mp4"
+   },
    "category": "muscle",
    "hook_type": "versus",
    "series": "تمرين العضلة",
@@ -865,7 +873,12 @@
    "idea_from": "owner, 2026-11-22: one Reel per muscle on how to train it in the gym (machines, sets, starting weight), shown by Blanket and Marah",
    "narrator": "blanket",
    "episode": 6,
-   "next_episode": "المقطع الجاي عن الترايسبس بتقديم مرح"
+   "next_episode": "المقطع الجاي عن الترايسبس بتقديم مرح",
+   "published": {
+    "instagram": "https://www.instagram.com/reel/DhVfm_lCUYT/",
+    "youtube": "https://www.youtube.com/shorts/eDFhPlCZ8HQ",
+    "tiktok": "https://www.tiktok.com/@theblanket.fit/video/7722887099514506514"
+   }
   },
   {
    "id": "r038",
