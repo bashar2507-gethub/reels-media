@@ -153,6 +153,13 @@
    "at": "2026-12-23T18:00:00+03:00",
    "video": "reels/r036/r036-video-290381d705.mp4",
    "status": "scheduled"
+  },
+  {
+   "reel": "r037",
+   "vidiq_postId": "6bf939b9-aab1-41f8-8975-fe5c06f031d0",
+   "at": "2026-12-24T18:00:00+03:00",
+   "video": "reels/r037/r037-video-adeb84d850.mp4",
+   "status": "scheduled"
   }
  ],
  "rule": "Owner 2026-12-18: on TikTok only Reels with Blanket or Marah."
