@@ -1,7 +1,7 @@
 {
  "reel_id": "r037",
  "reviewed_on": "2026-12-24",
- "method": "Pedrosa 2023 from PubMed (PMID 36828324); ACSM 2009 and Helms 2016 as verified for r031. The video states technique, sets, reps and progression; the caption only says it is based on studies (owner).",
+ "method": "Pedrosa 2023 from PubMed (PMID 36828324); ACSM 2009 and Helms 2016 as verified for r031. The video states technique, sets, reps and progression; the caption only says it is based on studies (owner). Caption (owner, 2026-12-24) adds study details and rest between sets; rest between exercises is practical guidance, not a study claim.",
  "claims": [
   {
    "claim_id": "r037-c1",
@@ -35,6 +35,28 @@
    "DOI_or_URL": "doi:10.1519/SSC.0000000000000218",
    "study_type": "Practical review",
    "finding": "RIR-based scale for choosing and adjusting load."
+  },
+  {
+   "claim_id": "r031-c3",
+   "claim": "Rest about 90-120 s between sets: rest longer than 60 s gave a small hypertrophy benefit, with no clear difference beyond about 90 s.",
+   "source_title": "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy",
+   "authors": "Singer A, Wolf M, Generoso L, et al., Schoenfeld BJ",
+   "year": 2024,
+   "journal": "Front Sports Act Living 6:1429789",
+   "DOI_or_URL": "https://doi.org/10.3389/fspor.2024.1429789 | PMID 39205815",
+   "study_type": "Systematic review with Bayesian meta-analysis",
+   "finding": "Small hypertrophic benefit for inter-set rest >60 s; no appreciable difference beyond 90 s (abstract read on frontiersin.org)."
+  },
+  {
+   "claim_id": "r031-c5",
+   "claim": "Muscle growth was similar across low, moderate and high loads; strength rose more with moderate and high loads, so 8-12 reps is a practical middle (caption only).",
+   "source_title": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis",
+   "authors": "Lopez P, Radaelli R, Taaffe DR, Newton RU, Galvão DA, Trajano GS, Teodoro JL, Kraemer WJ, Häkkinen K, Pinto RS",
+   "year": 2021,
+   "journal": "Med Sci Sports Exerc 53(6):1206-1216",
+   "DOI_or_URL": "doi:10.1249/MSS.0000000000002585 | PMID 33433148 | https://pmc.ncbi.nlm.nih.gov/articles/pmc8126497",
+   "study_type": "Systematic review and network meta-analysis: 28 studies, 747 healthy adults",
+   "finding": "No differences in hypertrophy between loads (low >15RM, moderate 9-15RM, high <=8RM); strength gains superior for high and moderate vs low load."
   }
  ]
 }
