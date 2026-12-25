@@ -30,6 +30,9 @@ def frame(spec: dict) -> Image.Image:
     if spec.get("background_image"):
         # a finished picture with an empty top, used as is
         c = Image.open(ROOT / spec["background_image"]).convert("RGBA").resize((W, H))
+        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(shade).rectangle([0, 0, W, 560], fill=(4, 14, 16, 165))
+        c.alpha_composite(shade.filter(ImageFilter.GaussianBlur(60)))
     else:
         c = background(W, H)
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
