@@ -27,15 +27,19 @@ TEAL = (63, 179, 181)
 
 
 def frame(spec: dict) -> Image.Image:
-    c = background(W, H)
-    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(shade).rectangle([0, 0, W, 1000], fill=(4, 14, 16, 130))
-    c.alpha_composite(shade.filter(ImageFilter.GaussianBlur(120)))
-    ch = spec["character"]
-    src = ROOT / ch["src"]
-    if ch.get("match_skin"):
-        src = match_skin(src, ROOT / "images" / "studies" / src.name)
-    place(c, cutout(src), ch.get("x", 0.5), ch.get("scale", 0.8), floor=ch.get("floor", 1.2))
+    if spec.get("background_image"):
+        # a finished picture with an empty top, used as is
+        c = Image.open(ROOT / spec["background_image"]).convert("RGBA").resize((W, H))
+    else:
+        c = background(W, H)
+        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(shade).rectangle([0, 0, W, 1000], fill=(4, 14, 16, 130))
+        c.alpha_composite(shade.filter(ImageFilter.GaussianBlur(120)))
+        ch = spec["character"]
+        src = ROOT / ch["src"]
+        if ch.get("match_skin"):
+            src = match_skin(src, ROOT / "images" / "studies" / src.name)
+        place(c, cutout(src), ch.get("x", 0.5), ch.get("scale", 0.8), floor=ch.get("floor", 1.2))
     d = ImageDraw.Draw(c, "RGBA")
     pill(d, 250, spec["label"], font("ExtraBold", 38), (29, 18, 6), AMBER)
     centred(d, 370, spec["title"], font("Black", 104), FG)
@@ -50,14 +54,13 @@ def frame(spec: dict) -> Image.Image:
     return c
 
 
-def caption(base: Image.Image, words: list[str]) -> Image.Image:
+def caption(base: Image.Image, words: list[str], y: int = 990) -> Image.Image:
     im = base.copy()
     d = ImageDraw.Draw(im, "RGBA")
     text = " ".join(words)
     f = font("Black", 64)
     box = d.textbbox((0, 0), text, font=f, direction="rtl", language="ar")
     w, h = box[2] - box[0], box[3] - box[1]
-    y = 990
     d.rounded_rectangle([(W - w) / 2 - 34, y - 22, (W + w) / 2 + 34, y + h + 26], radius=22, fill=(4, 14, 16, 200))
     d.text(((W - w) / 2 - box[0], y - box[1]), text, font=f, fill=AMBER, direction="rtl", language="ar")
     return im
@@ -92,7 +95,7 @@ def main() -> int:
             continue
         path = blank if words is None else tmp / f"c{n:03d}.jpg"
         if words is not None:
-            caption(base, words).save(path, quality=92)
+            caption(base, words, spec.get("caption_y", 990)).save(path, quality=92)
         lines += [f"file '{path.name}'", f"duration {end - start:.3f}"]
     lines.append(f"file '{path.name}'")
     (tmp / "list.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")

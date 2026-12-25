@@ -1,0 +1,18 @@
+{
+ "reel_id": "r042",
+ "reviewed_on": "2026-12-25",
+ "method": "PubMed abstract (PMID 32218059). Owner approved the script on 2026-12-25.",
+ "claims": [
+  {
+   "claim_id": "r042-c1",
+   "claim": "With the same resistance training, women and men gain similar relative muscle size; women showed a larger relative gain in upper-body strength.",
+   "source_title": "Sex Differences in Resistance Training: A Systematic Review and Meta-Analysis",
+   "authors": "Roberts BM, Nuckols G, Krieger JW",
+   "year": 2020,
+   "journal": "J Strength Cond Res 34(5):1448-1460",
+   "DOI_or_URL": "https://doi.org/10.1519/JSC.0000000000003521 | PMID 32218059",
+   "study_type": "Systematic review and meta-analysis, young to middle-aged adults",
+   "finding": "Hypertrophy ES 0.07, not significant; upper-body strength ES -0.60 favouring females (heterogeneity high); lower body no significant difference."
+  }
+ ]
+}

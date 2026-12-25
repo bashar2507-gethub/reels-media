@@ -1,0 +1,61 @@
+{
+ "id": "s005",
+ "purpose": "Story for the «دراسات» highlight (owner, 2026-12-25): women vs men, same resistance training. Marah's voice, one take (174 credits). Picture made by the owner in Gemini.",
+ "out_dir": "reels/studies/s005",
+ "audio": "content/audio/studies/s005_marah.mp3",
+ "label": "دراسات  ·  04",
+ "title": "عضل البنات ما يكبر؟",
+ "subtitle": "نفس تمرين الحديد… رجال ونساء",
+ "source": [
+  "Roberts B.M. et al., J Strength Cond Res, 2020",
+  "doi: 10.1519/JSC.0000000000003521"
+ ],
+ "institution": "مراجعة منهجية · أعمار من الشباب لمنتصف العمر",
+ "background_image": "images/studies/s005_marah.jpg",
+ "caption_y": 1500,
+ "evidence": {
+  "record": "content/evidence/r042.json"
+ },
+ "segments": [
+  {
+   "start": 0.147,
+   "end": 1.68,
+   "text": "العضل عند البنات ما يكبر؟"
+  },
+  {
+   "start": 2.24,
+   "end": 6.28,
+   "text": "مراجعة في ألفين وعشرين قارنت الرجال والنساء على نفس برنامج الحديد."
+  },
+  {
+   "start": 6.533,
+   "end": 9.24,
+   "text": "ولقت إن نسبة نمو العضل عندهم متقاربة،"
+  },
+  {
+   "start": 9.44,
+   "end": 13.12,
+   "text": "وفي قوة الجزء العلوي نسبة تحسّن النساء كانت أعلى."
+  },
+  {
+   "start": 13.257,
+   "end": 15.28,
+   "text": "هذا مقارنةً بنقطة البداية،"
+  },
+  {
+   "start": 15.36,
+   "end": 17.2,
+   "text": "مو إنك بتصيرين بحجم الرجال."
+  },
+  {
+   "start": 17.406,
+   "end": 19.04,
+   "text": "يعني لا تخافين من الحديد،"
+  },
+  {
+   "start": 19.16,
+   "end": 20.64,
+   "text": "ولا تستهينين بنفسك."
+  }
+ ]
+}
