@@ -161,6 +161,13 @@
    "video": "reels/r037/r037-video-adeb84d850.mp4",
    "status": "published",
    "url": "https://www.tiktok.com/@theblanket.fit/video/7722887099514506514"
+  },
+  {
+   "reel": "r038",
+   "vidiq_postId": "554571d2-27e0-4342-ba98-1bb563381e38",
+   "at": "2026-12-27T19:20:00+03:00",
+   "video": "reels/r038/r038-video-d114150836.mp4",
+   "status": "failed: vidIQ daily TikTok limit, retry pending"
   }
  ],
  "rule": "Owner 2026-12-18: on TikTok only Reels with Blanket or Marah."
