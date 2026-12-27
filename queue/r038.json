@@ -128,7 +128,7 @@
      0.0,
      0.0
     ],
-    "image_file": "images/gemini/r038/overhead_end.png",
+    "image_file": "images/gemini/r038/hook.png",
     "sentences": [
      {
       "say": "لكل تمرين ثلاث مجموعات، من ثمانية لاثنعش تكرار.",
@@ -138,15 +138,52 @@
        "from": "ثلاث",
        "y": 330
       }
-     },
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "visual": "r038-s6",
+    "fallback": "dumbbell",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0.0,
+     0.0
+    ],
+    "image_file": "images/gemini/r038/pushdown_start.png",
+    "sentences": [
      {
       "say": "وَقِّف وأنت لسّه تقدر تسوي تكرارين أو ثلاثة زيادة."
-     },
+     }
+    ],
+    "video_file": "assets/clips/r038_pushdown.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 0.75
+    }
+   },
+   {
+    "id": "s7",
+    "visual": "r038-s7",
+    "fallback": "dumbbell",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     0.0,
+     0.0
+    ],
+    "image_file": "images/gemini/r038/hook.png",
+    "sentences": [
      {
       "say": "وارتاح دقيقة ونص بين كل مجموعة والثانية.",
       "overlay": {
        "big": "1:30",
-       "small": "دقيقة راحة بين المجموعات",
+       "small": "دقيقة ونص راحة بين المجموعات",
        "from": "دقيقة",
        "y": 330
       }
@@ -154,8 +191,8 @@
     ]
    },
    {
-    "id": "s6",
-    "visual": "r038-s6",
+    "id": "s8",
+    "visual": "r038-s8",
     "fallback": "scale",
     "zoom": [
      1.0,
@@ -170,11 +207,16 @@
      {
       "say": "سهلت عليك؟ زِد الوزن. بس في جهاز المساعدة نَقِّص الوزن، عشان يصير أصعب."
      }
-    ]
+    ],
+    "video_file": "assets/clips/r038_dip.mp4",
+    "video_play": {
+     "speed": 1.0,
+     "back_speed": 0.75
+    }
    },
    {
-    "id": "s7",
-    "visual": "r038-s7",
+    "id": "s9",
+    "visual": "r038-s9",
     "fallback": "bookmark",
     "zoom": [
      1.0,
@@ -223,5 +265,6 @@
   "generation_id": "k2hiNbAodQCSWSlZ6Y7z",
   "timing_source": "ElevenLabs eleven_scribe_v1 transcription",
   "generated_on": "2026-12-27"
- }
+ },
+ "rerender_requested": "2026-12-27T16:00:00Z"
 }
