@@ -1141,6 +1141,33 @@
    }
   },
   {
+   "id": "r042",
+   "subject": "Fat loss, presented by Marah as a study highlight: walking (aerobic) versus weights (resistance) versus both, from the STRRIDE AT/RT trial",
+   "hook_idea": "تنشّف: مشي ولا حديد؟",
+   "claims": [
+    "In one 8-month randomized trial of 119 sedentary overweight or obese adults, aerobic training reduced body mass and fat mass more than resistance training alone",
+    "In the same trial, resistance training increased lean body mass more than aerobic training; combining both did not reduce fat mass more than aerobic training alone, though it took about twice the time",
+    "A meta-analysis in postmenopausal women found a similar pattern: aerobic training more effective for fat loss, resistance training more effective for muscle (association across trials; one population)"
+   ],
+   "seed_sources": [
+    "Willis LH et al., J Appl Physiol, 2012, DOI 10.1152/japplphysiol.01370.2011 (STRRIDE AT/RT; PubMed abstract read 2026-12-27)",
+    "Khalafi M et al., Front Endocrinol, 2023, DOI 10.3389/fendo.2023.1183765 (supporting only)"
+   ],
+   "status": "planned",
+   "category": "fat_loss",
+   "hook_type": "versus",
+   "series": "أيهما أفضل؟",
+   "template": "B",
+   "narrator": "marah",
+   "intro": "marah",
+   "note_owner": "owner 2026-12-27: make it a study highlight presented by Marah. The STRRIDE AT/RT trial is the Reel: its design (119 adults, 8 months, three groups) and three or four of its results on screen, then the takeaway (walking burns more fat, weights keep your muscle; take both). Marah narrates in her voice (Nora S), feminine first person, cheerful. Hedge: overweight sedentary adults, one trial.",
+   "idea_from": "weekly trends 2026-12-27: Walking Pad about 550,000 monthly searches, +113% a year (Rising Trends, updated 21 Dec 2026); ACSM 2027 trend #6 exercise for weight management",
+   "affiliate": {
+    "product": null,
+    "note": "No product helps this takeaway; no product line."
+   }
+  },
+  {
    "id": "r017",
    "subject": "The post-workout protein window",
    "hook_idea": "نافذة البروتين بعد التمرين: حقيقة أم مبالغة؟",
@@ -1344,7 +1371,7 @@
    "video": "reels/t001/t001-tiktok.mp4"
   }
  ],
- "order_note": "2026-11-15: planned items reordered by the first performance data. Muscle and training topics held Instagram viewers longer (average watch 8.6 s, 60% skipped in the first 3 s, 6 Reels) than fat-loss topics (5.1 s, 71%, 6 Reels), so training topics come first and fat-loss topics alternate with them. Re-checked every 5 published Reels from content/analytics/summary.json. 2026-11-15 (owner): four new ideas in the pattern of the best Reels so far (r006 sets, r007 creatine, r004 sleep, r002 protein: muscle-building, a practical number, the viewer's own situation) were added as r022-r025 and placed between the planned topics. 2026-11-15 (owner): the three best older Reels without the character (r004 sleep, r007 creatine, r002 protein) are remade with the current rules as r026-r028, one a week from December, between the new topics. 2026-11-22 (owner): the series «تمرين العضلة» (r031-r039, template C: one muscle per Reel, its gym exercises and machines, sets and reps, how to pick the starting weight, shown by Blanket and Marah) is placed one after each planned item. 2026-11-22 (owner): the series alternates narrators, Blanket (Jeddawi Echo) and Marah (Nora S), see `narrator`; the glutes Reel is Marah's. r035 is the hamstrings (back of the thigh), r036 the glutes. 2026-11-22 (owner): new order. 23 Nov r027 (creatine, whispered by Marah, hints at the training series); 26 Nov r040 (series intro with Blanket and Marah, a dialogue Reel made in chat, so manual_reel_date is 26 Nov); then the series r031-r039 in a row, all on gym machines, each ending with the next episode and its presenter (`next_episode`); the other topics, r015 first, come after the series. 2026-11-26 (owner): r040 was not made on 26 Nov; it moves to 29 Nov (manual_reel_date) and the series starts 2 Dec. 2026-11-30 (owner): r031 published early on 30 Nov at 13:10 with moving exercises; r032 (back, Marah) is made in chat, so manual_reel_date is 2 Dec. 2026-12-23 (owner): biceps (r037) then triceps (r038) come before hamstrings (r035), as more popular. 2026-12-23: back part 2 (r041) added after triceps.",
+ "order_note": "2026-11-15: planned items reordered by the first performance data. Muscle and training topics held Instagram viewers longer (average watch 8.6 s, 60% skipped in the first 3 s, 6 Reels) than fat-loss topics (5.1 s, 71%, 6 Reels), so training topics come first and fat-loss topics alternate with them. Re-checked every 5 published Reels from content/analytics/summary.json. 2026-11-15 (owner): four new ideas in the pattern of the best Reels so far (r006 sets, r007 creatine, r004 sleep, r002 protein: muscle-building, a practical number, the viewer's own situation) were added as r022-r025 and placed between the planned topics. 2026-11-15 (owner): the three best older Reels without the character (r004 sleep, r007 creatine, r002 protein) are remade with the current rules as r026-r028, one a week from December, between the new topics. 2026-11-22 (owner): the series «تمرين العضلة» (r031-r039, template C: one muscle per Reel, its gym exercises and machines, sets and reps, how to pick the starting weight, shown by Blanket and Marah) is placed one after each planned item. 2026-11-22 (owner): the series alternates narrators, Blanket (Jeddawi Echo) and Marah (Nora S), see `narrator`; the glutes Reel is Marah's. r035 is the hamstrings (back of the thigh), r036 the glutes. 2026-11-22 (owner): new order. 23 Nov r027 (creatine, whispered by Marah, hints at the training series); 26 Nov r040 (series intro with Blanket and Marah, a dialogue Reel made in chat, so manual_reel_date is 26 Nov); then the series r031-r039 in a row, all on gym machines, each ending with the next episode and its presenter (`next_episode`); the other topics, r015 first, come after the series. 2026-11-26 (owner): r040 was not made on 26 Nov; it moves to 29 Nov (manual_reel_date) and the series starts 2 Dec. 2026-11-30 (owner): r031 published early on 30 Nov at 13:10 with moving exercises; r032 (back, Marah) is made in chat, so manual_reel_date is 2 Dec. 2026-12-23 (owner): biceps (r037) then triceps (r038) come before hamstrings (r035), as more popular. 2026-12-23: back part 2 (r041) added after triceps. 2026-12-27 (owner): r042 (walking or weights for fat loss, a study highlight presented by Marah) added after r026, a fat-loss topic three Reels after r013 and before r018.",
  "affiliate": {
   "program": "Amazon.sa Associates",
   "tracking_id": "uxoxufit-21",
