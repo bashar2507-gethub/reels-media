@@ -964,39 +964,6 @@
    "next_episode": "المقطع الجاي عن السمانة"
   },
   {
-   "id": "r043",
-   "subject": "How to train the legs (quads) in the gym",
-   "muscle": "quads",
-   "claims": [
-    "Deeper squats grew the glutes and adductors more than half squats, with similar quadriceps growth; the leg extension adds direct quadriceps work",
-    "A practical start for beginners is 8-12 repetitions per set with a load that leaves about 2-3 repetitions in reserve; when the top of the range is passed, the load goes up a little (ACSM: about 2-10%)",
-    "About 10 or more hard sets per muscle per week, split over at least two sessions, gives more growth than fewer sets"
-   ],
-   "seed_sources": [
-    "Kubo K et al., Eur J Appl Physiol, 2019 (squat depth and lower limb muscle volumes, PMID 31230110)",
-    "Pedrosa GF et al., Eur J Sport Sci, 2022 (leg extension partials at long muscle lengths)",
-    "American College of Sports Medicine position stand, Progression models in resistance training for healthy adults, Med Sci Sports Exerc, 2009",
-    "Schoenfeld BJ, Ogborn D, Krieger JW, J Sports Sci, 2017 (dose-response of weekly sets and muscle hypertrophy)",
-    "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
-    "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
-   ],
-   "category": "muscle",
-   "hook_type": "how_many",
-   "series": "تمرين العضلة",
-   "template": "C",
-   "exercises": [
-    "leg press",
-    "hack squat machine",
-    "leg extension"
-   ],
-   "status": "planned",
-   "episode": 4,
-   "hook_idea": "to be proposed to the owner",
-   "narrator": "marah",
-   "remake_of": "r034",
-   "idea_from": "owner, 2026-12-29: r034 was poor; every exercise must be performed on its machine with a checked moving clip, never a character standing beside it"
-  },
-  {
    "id": "r039",
    "subject": "How to train the calves in the gym",
    "muscle": "calves",
@@ -1027,6 +994,88 @@
    "idea_from": "owner, 2026-11-22: one Reel per muscle on how to train it in the gym (machines, sets, starting weight), shown by Blanket and Marah",
    "narrator": "blanket",
    "episode": 9,
+   "next_episode": "المقطع الجاي عن الفخذ الأمامي بتقديم مرح"
+  },
+  {
+   "id": "r043",
+   "subject": "How to train the legs (quads) in the gym",
+   "muscle": "quads",
+   "claims": [
+    "Deeper squats grew the glutes and adductors more than half squats, with similar quadriceps growth; the leg extension adds direct quadriceps work",
+    "A practical start for beginners is 8-12 repetitions per set with a load that leaves about 2-3 repetitions in reserve; when the top of the range is passed, the load goes up a little (ACSM: about 2-10%)",
+    "About 10 or more hard sets per muscle per week, split over at least two sessions, gives more growth than fewer sets"
+   ],
+   "seed_sources": [
+    "Kubo K et al., Eur J Appl Physiol, 2019 (squat depth and lower limb muscle volumes, PMID 31230110)",
+    "Pedrosa GF et al., Eur J Sport Sci, 2022 (leg extension partials at long muscle lengths)",
+    "American College of Sports Medicine position stand, Progression models in resistance training for healthy adults, Med Sci Sports Exerc, 2009",
+    "Schoenfeld BJ, Ogborn D, Krieger JW, J Sports Sci, 2017 (dose-response of weekly sets and muscle hypertrophy)",
+    "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
+    "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
+   ],
+   "category": "muscle",
+   "hook_type": "how_many",
+   "series": "تمرين العضلة",
+   "template": "C",
+   "exercises": [
+    "leg press",
+    "hack squat machine",
+    "leg extension"
+   ],
+   "status": "planned",
+   "episode": 4,
+   "hook_idea": "to be proposed to the owner",
+   "narrator": "marah",
+   "remake_of": "r034",
+   "idea_from": "owner, 2026-12-29: r034 was poor; every exercise must be performed on its machine with a checked moving clip, never a character standing beside it",
+   "next_episode": "المقطع الجاي عن البطن"
+  },
+  {
+   "id": "r044",
+   "subject": "How to train the abs in the gym",
+   "muscle": "abs",
+   "hook_idea": "to be proposed to the owner",
+   "claims": [],
+   "seed_sources": [
+    "to be verified before the build"
+   ],
+   "status": "planned",
+   "category": "muscle",
+   "series": "تمرين العضلة",
+   "template": "C",
+   "exercises": [
+    "ab crunch machine",
+    "kneeling cable crunch",
+    "captain's chair knee raise"
+   ],
+   "narrator": "blanket",
+   "episode": 10,
+   "idea_from": "owner, 2026-12-29",
+   "note": "exercises are a proposal; machines/cables only",
+   "next_episode": "المقطع الجاي عن السواعد"
+  },
+  {
+   "id": "r045",
+   "subject": "How to train the forearms in the gym",
+   "muscle": "forearms",
+   "hook_idea": "to be proposed to the owner",
+   "claims": [],
+   "seed_sources": [
+    "to be verified before the build"
+   ],
+   "status": "planned",
+   "category": "muscle",
+   "series": "تمرين العضلة",
+   "template": "C",
+   "exercises": [
+    "cable wrist curl",
+    "cable reverse curl",
+    "cable hammer curl (rope)"
+   ],
+   "narrator": "blanket",
+   "episode": 11,
+   "idea_from": "owner, 2026-12-29",
+   "note": "exercises are a proposal; machines/cables only",
    "next_episode": "المقطع الجاي عن الظهر، الجزء الثاني، بتقديم مرح"
   },
   {
@@ -1054,7 +1103,7 @@
    ],
    "narrator": "marah",
    "idea_from": "owner, 2026-12-23",
-   "episode": 10,
+   "episode": 12,
    "next_episode": "آخر حلقة في السلسلة: ادعُ للمتابعة بدون ذكر حلقة قادمة"
   },
   {
@@ -1417,7 +1466,7 @@
    "video": "reels/t001/t001-tiktok.mp4"
   }
  ],
- "order_note": "2026-11-15: planned items reordered by the first performance data. Muscle and training topics held Instagram viewers longer (average watch 8.6 s, 60% skipped in the first 3 s, 6 Reels) than fat-loss topics (5.1 s, 71%, 6 Reels), so training topics come first and fat-loss topics alternate with them. Re-checked every 5 published Reels from content/analytics/summary.json. 2026-11-15 (owner): four new ideas in the pattern of the best Reels so far (r006 sets, r007 creatine, r004 sleep, r002 protein: muscle-building, a practical number, the viewer's own situation) were added as r022-r025 and placed between the planned topics. 2026-11-15 (owner): the three best older Reels without the character (r004 sleep, r007 creatine, r002 protein) are remade with the current rules as r026-r028, one a week from December, between the new topics. 2026-11-22 (owner): the series «تمرين العضلة» (r031-r039, template C: one muscle per Reel, its gym exercises and machines, sets and reps, how to pick the starting weight, shown by Blanket and Marah) is placed one after each planned item. 2026-11-22 (owner): the series alternates narrators, Blanket (Jeddawi Echo) and Marah (Nora S), see `narrator`; the glutes Reel is Marah's. r035 is the hamstrings (back of the thigh), r036 the glutes. 2026-11-22 (owner): new order. 23 Nov r027 (creatine, whispered by Marah, hints at the training series); 26 Nov r040 (series intro with Blanket and Marah, a dialogue Reel made in chat, so manual_reel_date is 26 Nov); then the series r031-r039 in a row, all on gym machines, each ending with the next episode and its presenter (`next_episode`); the other topics, r015 first, come after the series. 2026-11-26 (owner): r040 was not made on 26 Nov; it moves to 29 Nov (manual_reel_date) and the series starts 2 Dec. 2026-11-30 (owner): r031 published early on 30 Nov at 13:10 with moving exercises; r032 (back, Marah) is made in chat, so manual_reel_date is 2 Dec. 2026-12-23 (owner): biceps (r037) then triceps (r038) come before hamstrings (r035), as more popular. 2026-12-23: back part 2 (r041) added after triceps. 2026-12-27 (owner): r042 (walking or weights for fat loss, a study highlight presented by Marah) added after r026, a fat-loss topic three Reels after r013 and before r018. 2026-12-29 (owner): back part 2 (r041) moves after the basic muscles; hamstrings (r035) ep 8, calves (r039) ep 9, back part 2 ep 10. 2026-12-29: quads remade as r043 (episode 4), proposed right after hamstrings.",
+ "order_note": "2026-11-15: planned items reordered by the first performance data. Muscle and training topics held Instagram viewers longer (average watch 8.6 s, 60% skipped in the first 3 s, 6 Reels) than fat-loss topics (5.1 s, 71%, 6 Reels), so training topics come first and fat-loss topics alternate with them. Re-checked every 5 published Reels from content/analytics/summary.json. 2026-11-15 (owner): four new ideas in the pattern of the best Reels so far (r006 sets, r007 creatine, r004 sleep, r002 protein: muscle-building, a practical number, the viewer's own situation) were added as r022-r025 and placed between the planned topics. 2026-11-15 (owner): the three best older Reels without the character (r004 sleep, r007 creatine, r002 protein) are remade with the current rules as r026-r028, one a week from December, between the new topics. 2026-11-22 (owner): the series «تمرين العضلة» (r031-r039, template C: one muscle per Reel, its gym exercises and machines, sets and reps, how to pick the starting weight, shown by Blanket and Marah) is placed one after each planned item. 2026-11-22 (owner): the series alternates narrators, Blanket (Jeddawi Echo) and Marah (Nora S), see `narrator`; the glutes Reel is Marah's. r035 is the hamstrings (back of the thigh), r036 the glutes. 2026-11-22 (owner): new order. 23 Nov r027 (creatine, whispered by Marah, hints at the training series); 26 Nov r040 (series intro with Blanket and Marah, a dialogue Reel made in chat, so manual_reel_date is 26 Nov); then the series r031-r039 in a row, all on gym machines, each ending with the next episode and its presenter (`next_episode`); the other topics, r015 first, come after the series. 2026-11-26 (owner): r040 was not made on 26 Nov; it moves to 29 Nov (manual_reel_date) and the series starts 2 Dec. 2026-11-30 (owner): r031 published early on 30 Nov at 13:10 with moving exercises; r032 (back, Marah) is made in chat, so manual_reel_date is 2 Dec. 2026-12-23 (owner): biceps (r037) then triceps (r038) come before hamstrings (r035), as more popular. 2026-12-23: back part 2 (r041) added after triceps. 2026-12-27 (owner): r042 (walking or weights for fat loss, a study highlight presented by Marah) added after r026, a fat-loss topic three Reels after r013 and before r018. 2026-12-29 (owner): back part 2 (r041) moves after the basic muscles; hamstrings (r035) ep 8, calves (r039) ep 9, back part 2 ep 10. 2026-12-29: quads remade as r043 (episode 4), proposed right after hamstrings. 2026-12-29 (owner): abs (r044) and forearms (r045) after calves and before back part 2. Calves follow hamstrings directly because the r035 narration announces calves; quads remake r043 comes next.",
  "affiliate": {
   "program": "Amazon.sa Associates",
   "tracking_id": "uxoxufit-21",
