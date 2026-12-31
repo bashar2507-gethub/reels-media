@@ -942,7 +942,7 @@
     "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
     "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
    ],
-   "status": "rendered",
+   "status": "scheduled",
    "category": "muscle",
    "hook_type": "versus",
    "series": "تمرين العضلة",
@@ -961,7 +961,13 @@
    },
    "narrator": "blanket",
    "episode": 8,
-   "next_episode": "المقطع الجاي عن السمانة"
+   "next_episode": "المقطع الجاي عن السمانة",
+   "publish_at": "2026-12-31T18:00:00+03:00",
+   "metricool_post_ids": {
+    "instagram": 496059811,
+    "youtube": 496059948
+   },
+   "tiktok_vidiq_postId": "df66bf88-b7c3-49c6-ab0f-038913abafa9"
   },
   {
    "id": "r039",
