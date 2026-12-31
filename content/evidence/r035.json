@@ -1,0 +1,62 @@
+{
+ "reel_id": "r035",
+ "reviewed_on": "2026-12-31",
+ "method": "Maeo 2021 and More 1993 from PubMed; the other sources as verified for r031.",
+ "claims": [
+  {
+   "claim_id": "r035-c1",
+   "claim": "Seated leg curls grew the hamstrings more than prone (lying) leg curls.",
+   "source_title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths",
+   "authors": "Maeo S et al.",
+   "year": 2021,
+   "journal": "Med Sci Sports Exerc",
+   "DOI_or_URL": "https://doi.org/10.1249/MSS.0000000000002523 | PMID 33009197",
+   "study_type": "Within-person trial, 20 adults, 12 weeks",
+   "finding": "Whole hamstrings +14% seated vs +9% prone. One study."
+  },
+  {
+   "claim_id": "r035-c2",
+   "claim": "The hamstrings help support the knee (hook wording; no injury-prevention claim).",
+   "source_title": "Hamstrings - an anterior cruciate ligament protagonist. An in vitro study",
+   "authors": "More RC et al.",
+   "year": 1993,
+   "journal": "Am J Sports Med",
+   "DOI_or_URL": "https://doi.org/10.1177/036354659302100212 | PMID 8465918",
+   "study_type": "Cadaver knee study",
+   "finding": "Hamstring load reduced anterior tibial translation. Laboratory evidence only."
+  },
+  {
+   "claim_id": "r031-c2",
+   "claim": "Beginners: 3 sets of 8-12 repetitions; increase the load by about 2-10% when the top of the range is exceeded.",
+   "source_title": "Progression models in resistance training for healthy adults",
+   "authors": "American College of Sports Medicine",
+   "year": 2009,
+   "journal": "Med Sci Sports Exerc 41(3):687-708",
+   "DOI_or_URL": "PMID 19204579",
+   "study_type": "Position stand",
+   "finding": "Novice: 1-3 sets of 8-12 repetitions; 2-10% load increase when 1-2 reps over the target can be done on two consecutive sessions."
+  },
+  {
+   "claim_id": "r031-c4",
+   "claim": "Pick a load that leaves about 2-3 repetitions in reserve (practical guidance, caption only).",
+   "source_title": "Application of the Repetitions in Reserve-Based Rating of Perceived Exertion Scale for Resistance Training",
+   "authors": "Helms ER, Cronin J, Storey A, Zourdos MC",
+   "year": 2016,
+   "journal": "Strength Cond J 38(4):42-49",
+   "DOI_or_URL": "doi:10.1519/SSC.0000000000000218",
+   "study_type": "Practical review",
+   "finding": "RIR-based scale for choosing and adjusting load."
+  },
+  {
+   "claim_id": "r031-c3",
+   "claim": "Rest about 90-120 s between sets: rest longer than 60 s gave a small hypertrophy benefit, with no clear difference beyond about 90 s.",
+   "source_title": "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy",
+   "authors": "Singer A, Wolf M, Generoso L, et al., Schoenfeld BJ",
+   "year": 2024,
+   "journal": "Front Sports Act Living 6:1429789",
+   "DOI_or_URL": "https://doi.org/10.3389/fspor.2024.1429789 | PMID 39205815",
+   "study_type": "Systematic review with Bayesian meta-analysis",
+   "finding": "Small hypertrophic benefit for inter-set rest >60 s; no appreciable difference beyond 90 s (abstract read on frontiersin.org)."
+  }
+ ]
+}
