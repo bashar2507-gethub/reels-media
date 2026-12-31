@@ -942,7 +942,7 @@
     "Schoenfeld BJ, Ogborn D, Krieger JW, Sports Med, 2016 (training frequency meta-analysis)",
     "Helms ER et al., Strength Cond J, 2016 (repetitions-in-reserve RPE scale)"
    ],
-   "status": "scheduled",
+   "status": "published",
    "category": "muscle",
    "hook_type": "versus",
    "series": "تمرين العضلة",
@@ -967,7 +967,13 @@
     "instagram": 496059811,
     "youtube": 496059948
    },
-   "tiktok_vidiq_postId": "df66bf88-b7c3-49c6-ab0f-038913abafa9"
+   "tiktok_vidiq_postId": "df66bf88-b7c3-49c6-ab0f-038913abafa9",
+   "published_at": "2026-12-31T18:00:00+03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhnhGCAv6TM/"
+   },
+   "youtube_note": "Metricool Free limit (4 YouTube videos a month); vidIQ draft 11bb64a0 waits for the owner YouTube verification",
+   "tiktok_note": "delivered to TikTok drafts; owner publishes in the app"
   },
   {
    "id": "r039",
